@@ -128,6 +128,7 @@ Corpus issu d'un travail de recherche consacré au graffiti à Toulouse, étudia
 ## Auteure
 
  👩‍💻 Laura Lepannetier
-Projet réalisé dans le cadre du Mastère Tech Lead.
+
+Projet réalisé en collaboration avec une étudiante en architecture.
 
 [GitHub](https://github.com/laura-lpn)
