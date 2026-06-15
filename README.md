@@ -1,59 +1,133 @@
-# Urbanmap
+<img src="public/assets/favicon.svg" width="100">
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.7.
+# UrbanMap
 
-## Development server
+UrbanMap est une application de cartographie interactive permettant d'explorer et d'analyser des données urbaines à Toulouse.
 
-To start a local development server, run:
+Le projet propose deux modes d'exploration :
 
-```bash
-ng serve
-```
+Toulouse bâtie : découverte du patrimoine architectural à travers un corpus de maisons toulousaines.
+Toulouse peinte : exploration du graffiti, du street-art et de leur inscription dans l'espace public toulousain.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+L'objectif est de rendre accessibles des données issues de travaux de recherche universitaires et de les valoriser à travers une interface cartographique moderne et interactive.
 
-## Code scaffolding
+[lien du site](https://urbanmap.lauralpn.fr)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## Fonctionnalités
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+1. Exploration des maisons toulousaines
 
-```bash
-ng generate --help
-```
+    - Visualisation des maisons sur une carte interactive.
+    - Consultation des caractéristiques architecturales :
+        - Quartier
+        - Nombre de niveaux
+        - Présence d'oculi
+        - Type de façade
+        - Éléments architecturaux remarquables
+    - Filtres multicritères.
+    - Statistiques et regroupements cartographiques.
 
-## Building
+2. Exploration du graffiti et du street-art
+    - Cartographie des œuvres recensées dans Toulouse.
+    - Consultation des informations associées :
+        - Artiste
+        - Année
+        - Type d'œuvre
+        - Quartier
+        - Description
+    - Galerie photographique.
+    - Recherche et filtrage des œuvres.
 
-To build the project run:
+3. Cartographie interactive
+    - Affichage des données sur une carte.
+    - Clustering automatique des points.
+    - Filtres dynamiques.
+    - Panneau de détail contextuel.
+    - Navigation fluide entre les différents modes d'exploration.
 
-```bash
-ng build
-```
+4. Valorisation de données de recherche
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+    Le projet s'appuie sur :
+      - Un mémoire consacré aux maisons toulousaines.
+      - Un mémoire consacré au graffiti à Toulouse.
+      - Des corpus de données géolocalisées constitués dans le cadre de travaux universitaires.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Technologies utilisées
 
-```bash
-ng test
-```
+- Angular
+- TypeScript
+- Tailwind CSS
+- Leaflet
+- OpenStreetMap
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+## Installation
 
-```bash
-ng e2e
-```
+1. Cloner le dépôt
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+    ```bash
+    git clone https://github.com/votre-utilisateur/urbanmap.git
+    cd urbanmap
+    ```
 
-## Additional Resources
+2. Installer les dépendances
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+    ```bash
+    npm install
+    ```
+
+3. Lancer le serveur de développement
+
+    ```bash
+    ng serve
+    ```
+
+L'application sera accessible à l'adresse :
+
+    ```bash
+    http://localhost:4200
+    ```
+
+4. Build de production
+
+    ```bash
+    ng build
+    ```
+
+---
+
+## Sources des données
+
+### Maisons toulousaines
+
+Corpus architectural réalisé dans le cadre d'un mémoire universitaire portant sur l'évolution et les caractéristiques de la maison toulousaine.
+
+### Graffiti toulousain
+
+Corpus issu d'un travail de recherche consacré au graffiti à Toulouse, étudiant son évolution entre marginalisation et institutionnalisation.
+
+---
+
+## Aperçu du projet
+
+### Carte des maisons toulousaines
+
+<img src="public/screenshots/house.png" width="40%">
+
+### Carte du graffiti toulousain
+
+<img src="public/screenshots/graffiti.png" width="40%">
+
+---
+
+## Auteure
+
+ 👩‍💻 Laura Lepannetier
+Projet réalisé dans le cadre du Mastère Tech Lead.
+
+[GitHub](https://github.com/laura-lpn)
