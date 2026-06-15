@@ -1,0 +1,3422 @@
+[
+  {
+    "id": "graffiti-001",
+    "kind": "graffiti",
+    "map": {
+      "title": "Le Voilage",
+      "lat": 43.6028026,
+      "lng": 1.4574381,
+      "district": "Guilhemery",
+      "image": "graffiti-001.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "year": "1992",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Le Voilage",
+      "artist": "Jacques Joos",
+      "year": "1992",
+      "district": "Guilhemery",
+      "address": "12 Boulevard de la Gare, 31500 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-002",
+    "kind": "graffiti",
+    "map": {
+      "title": "Fresque collaborative",
+      "lat": 43.6093566,
+      "lng": 1.437838,
+      "district": "Arnaud Bernard",
+      "image": "graffiti-002.webp"
+    },
+    "filters": {
+      "district": "Arnaud Bernard",
+      "year": "1994",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Fresque collaborative",
+      "artist": "Truskool",
+      "year": "1994",
+      "district": "Arnaud Bernard",
+      "address": "Jardin d'Embarthe, 31000 Toulouse",
+      "themes": "Cartoon",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-003",
+    "kind": "graffiti",
+    "map": {
+      "title": "La Justice",
+      "lat": 43.6151085,
+      "lng": 1.4525294,
+      "district": "Marengo",
+      "image": "graffiti-003.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "year": "2015",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "La Justice",
+      "artist": "Snake",
+      "year": "2015",
+      "district": "Marengo",
+      "address": "26 Avenue de Lyon, 31500 Toulouse",
+      "themes": "La justice est-elle si juste que cela ?",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-004",
+    "kind": "graffiti",
+    "map": {
+      "title": "Motifs en relief-02",
+      "lat": 43.6039542,
+      "lng": 1.4459089,
+      "district": "Capitole",
+      "image": "graffiti-004.webp"
+    },
+    "filters": {
+      "district": "Capitole",
+      "year": "2015",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Motifs en relief-02",
+      "artist": "Der",
+      "year": "2015",
+      "district": "Capitole",
+      "address": "1 Rue Lapeyrouse, 31000 Toulouse",
+      "themes": "Motifs en 3D - Calligraffiti",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Festival Wops",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-005",
+    "kind": "graffiti",
+    "map": {
+      "title": "Œil calligraphique",
+      "lat": 43.5798298,
+      "lng": 1.4617659,
+      "district": "Saouzelong",
+      "image": "graffiti-005.webp"
+    },
+    "filters": {
+      "district": "Saouzelong",
+      "year": "2015",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Œil calligraphique",
+      "artist": "Reso & Mondé",
+      "year": "2015",
+      "district": "Saouzelong",
+      "address": "19 Rue Jeanne Marvig, 31400 Toulouse",
+      "themes": "Calligraphie",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Commande privée",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-006",
+    "kind": "graffiti",
+    "map": {
+      "title": "Femme marocaine",
+      "lat": 43.5771884,
+      "lng": 1.4755345,
+      "district": "Montaudran",
+      "image": "graffiti-006.webp"
+    },
+    "filters": {
+      "district": "Montaudran",
+      "year": "2015",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Femme marocaine",
+      "artist": "Hendrik Beikirch ECB",
+      "year": "2015",
+      "district": "Montaudran",
+      "address": "Espace Cobalt, 55 Avenue Louis Breguet, 31400 Toulouse",
+      "themes": "Tracing Moroco, portraits basés sur le voyage et la rencontre",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-007",
+    "kind": "graffiti",
+    "map": {
+      "title": "Couvent des dominicains",
+      "lat": 43.5673327,
+      "lng": 1.461183,
+      "district": "Rangueil",
+      "image": "graffiti-007.webp"
+    },
+    "filters": {
+      "district": "Rangueil",
+      "year": "2015",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Couvent des dominicains",
+      "artist": "100Taur",
+      "year": "2015",
+      "district": "Rangueil",
+      "address": "3 Impasse Henri Lacordaire, 31400 Toulouse",
+      "themes": "Portrait Saint-Dominique",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Privé - Ordre religieux des frères dominicains",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-008",
+    "kind": "graffiti",
+    "map": {
+      "title": "Formes géométriques-5",
+      "lat": 43.5814196,
+      "lng": 1.4626023,
+      "district": "Saouzelong",
+      "image": "graffiti-008.webp"
+    },
+    "filters": {
+      "district": "Saouzelong",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Formes géométriques-5",
+      "artist": "Reso",
+      "year": "2016",
+      "district": "Saouzelong",
+      "address": "1 Rue Paul Eluard, 31400 Toulouse",
+      "themes": "Formes géométriques",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-009",
+    "kind": "graffiti",
+    "map": {
+      "title": "Gilgamesh",
+      "lat": 43.5861999,
+      "lng": 1.4535809,
+      "district": "Le Busca",
+      "image": "graffiti-009.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Gilgamesh",
+      "artist": "Monsieur Poes & JoBeR",
+      "year": "2016",
+      "district": "Le Busca",
+      "address": "30 Rue Marceau, 31400 Toulouse",
+      "themes": "L'épopée de Gilgamesh",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-010",
+    "kind": "graffiti",
+    "map": {
+      "title": "Story Telling",
+      "lat": 43.5638393,
+      "lng": 1.4665596,
+      "district": "Rangueil",
+      "image": "graffiti-010.webp"
+    },
+    "filters": {
+      "district": "Rangueil",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Story Telling",
+      "artist": "Ben Eine",
+      "year": "2016",
+      "district": "Rangueil",
+      "address": "57 rue Hypatie, 31400 Toulouse",
+      "themes": "Calligraphie",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-011",
+    "kind": "graffiti",
+    "map": {
+      "title": "Symphonie des songes",
+      "lat": 43.5980575,
+      "lng": 1.4418456,
+      "district": "Carmes",
+      "image": "graffiti-011.webp"
+    },
+    "filters": {
+      "district": "Carmes",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Symphonie des songes",
+      "artist": "Miss Van",
+      "year": "2016",
+      "district": "Carmes",
+      "address": "5 Rue du Pont de Tounis, 31000 Toulouse",
+      "themes": "Sauvage et féminin",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-012",
+    "kind": "graffiti",
+    "map": {
+      "title": "Tristesse",
+      "lat": 43.5872549,
+      "lng": 1.4609723,
+      "district": "Pont des demoiselles",
+      "image": "graffiti-012.webp"
+    },
+    "filters": {
+      "district": "Pont des demoiselles",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Tristesse",
+      "artist": "ARYZ",
+      "year": "2016",
+      "district": "Pont des demoiselles",
+      "address": "2 Boulevard de la Méditerranée, 31400 Toulouse",
+      "themes": "Etrange et émotionnel",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-013",
+    "kind": "graffiti",
+    "map": {
+      "title": "Cheval de Troie",
+      "lat": 43.5933614,
+      "lng": 1.4138087,
+      "district": "Arènes",
+      "image": "graffiti-013.webp"
+    },
+    "filters": {
+      "district": "Arènes",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Cheval de Troie",
+      "artist": "HoNeT",
+      "year": "2016",
+      "district": "Arènes",
+      "address": "2 Rue de Négogousses, 31000 Toulouse",
+      "themes": "Version humoristique du Cheval de Troie",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-014",
+    "kind": "graffiti",
+    "map": {
+      "title": "Fresque collaborative",
+      "lat": 43.6201551,
+      "lng": 1.4459934,
+      "district": "Négreneys",
+      "image": "graffiti-014.webp"
+    },
+    "filters": {
+      "district": "Négreneys",
+      "year": "2016",
+      "technique": "Graffiti",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Fresque collaborative",
+      "artist": "Skore 999 & Katre & Marcs & Reso & Toncé",
+      "year": "2016",
+      "district": "Négreneys",
+      "address": "75 Rue Pierre Cazeneuve, 31200 Toulouse",
+      "themes": "",
+      "technique": "Graffiti",
+      "support": "Mur clotûre",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-015",
+    "kind": "graffiti",
+    "map": {
+      "title": "Le Poumon",
+      "lat": 43.5814196,
+      "lng": 1.4626023,
+      "district": "Saouzelong",
+      "image": "graffiti-015.webp"
+    },
+    "filters": {
+      "district": "Saouzelong",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Le Poumon",
+      "artist": "SatOne & WOW123",
+      "year": "2016",
+      "district": "Saouzelong",
+      "address": "1 Rue Paul Eluard, 31400 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-016",
+    "kind": "graffiti",
+    "map": {
+      "title": "La Bergère",
+      "lat": 43.5801186,
+      "lng": 1.4497972,
+      "district": "Saint-Agne",
+      "image": "graffiti-016.webp"
+    },
+    "filters": {
+      "district": "Saint-Agne",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "La Bergère",
+      "artist": "Maye & Mondé",
+      "year": "2016",
+      "district": "Saint-Agne",
+      "address": "64 Avenue de l'URSS, 31400 Toulouse",
+      "themes": "Bergère & Calligraphie",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-017",
+    "kind": "graffiti",
+    "map": {
+      "title": "Magie de la lecture",
+      "lat": 43.5851788,
+      "lng": 1.4621457,
+      "district": "Pont des demoiselles",
+      "image": "graffiti-017.webp"
+    },
+    "filters": {
+      "district": "Pont des demoiselles",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Magie de la lecture",
+      "artist": "Jace",
+      "year": "2016",
+      "district": "Pont des demoiselles",
+      "address": "21 Boulevard de la Méditerranée, 31400 Toulouse",
+      "themes": "Voyage au travers de la lecture",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-018",
+    "kind": "graffiti",
+    "map": {
+      "title": "Piste des géants",
+      "lat": 43.5869585,
+      "lng": 1.4626826,
+      "district": "Pont des demoiselles",
+      "image": "graffiti-018.webp"
+    },
+    "filters": {
+      "district": "Pont des demoiselles",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Piste des géants",
+      "artist": "Reso & Mondé",
+      "year": "2016",
+      "district": "Pont des demoiselles",
+      "address": "21 Avenue Saint-Exupéry, 31400 Toulouse",
+      "themes": "Référence à Toulouse - Sur la piste des géants",
+      "technique": "Fresque murale",
+      "support": "Sous un pont chemin de fer",
+      "status": "Festival Sô Tolosa",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-019",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sur la piste",
+      "lat": 43.5869585,
+      "lng": 1.4626826,
+      "district": "Pont des demoiselles",
+      "image": "graffiti-019.webp"
+    },
+    "filters": {
+      "district": "Pont des demoiselles",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sur la piste",
+      "artist": "Sismik & Azot",
+      "year": "2016",
+      "district": "Pont des demoiselles",
+      "address": "21 Avenue Saint-Exupéry, 31400 Toulouse",
+      "themes": "Référence à Toulouse - Sur la piste des géants",
+      "technique": "Fresque murale",
+      "support": "Sous un pont chemin de fer",
+      "status": "Festival Sô Tolosa",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-020",
+    "kind": "graffiti",
+    "map": {
+      "title": "Euro drapeaux",
+      "lat": 43.5827446,
+      "lng": 1.4371729,
+      "district": "Île du Ramier",
+      "image": "graffiti-020.webp"
+    },
+    "filters": {
+      "district": "Île du Ramier",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Euro drapeaux",
+      "artist": "Taroe & Mondé & Stéphane Opéra",
+      "year": "2016",
+      "district": "Île du Ramier",
+      "address": "Allée du Professeur Camille Soula, 31400 Toulouse",
+      "themes": "Euro 2016",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Commande publique - Euro 2016  - Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-021",
+    "kind": "graffiti",
+    "map": {
+      "title": "Toulouse",
+      "lat": 43.5844115,
+      "lng": 1.4374709,
+      "district": "Île du Ramier",
+      "image": "graffiti-021.webp"
+    },
+    "filters": {
+      "district": "Île du Ramier",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Toulouse",
+      "artist": "Collectif Dr Colors",
+      "year": "2016",
+      "district": "Île du Ramier",
+      "address": "Rue Colette Besson, 31400 Toulouse",
+      "themes": "Euro 2016",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Commande publique - Euro 2016 - Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-022",
+    "kind": "graffiti",
+    "map": {
+      "title": "Jardin estival",
+      "lat": 43.5990471,
+      "lng": 1.4178908,
+      "district": "Bourrassol",
+      "image": "graffiti-022.webp"
+    },
+    "filters": {
+      "district": "Bourrassol",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Jardin estival",
+      "artist": "YGrek Beats",
+      "year": "2016",
+      "district": "Bourrassol",
+      "address": "1 Rue des Braves, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-023",
+    "kind": "graffiti",
+    "map": {
+      "title": "Fresque du souvenirs",
+      "lat": 43.6146214,
+      "lng": 1.4245232,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-023.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Fresque du souvenirs",
+      "artist": "Korail",
+      "year": "2016",
+      "district": "Ponts Jumeaux",
+      "address": "12 Rue Roland Garros, 31200 Toulouse",
+      "themes": "Référence à Toulouse",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-024",
+    "kind": "graffiti",
+    "map": {
+      "title": "Penser Rêver",
+      "lat": 43.5789132,
+      "lng": 1.4620005,
+      "district": "Saouzelong",
+      "image": "graffiti-024.webp"
+    },
+    "filters": {
+      "district": "Saouzelong",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Penser Rêver",
+      "artist": "Elliot Tupac & Donoteat Dne & Ruta Mare",
+      "year": "2016",
+      "district": "Saouzelong",
+      "address": "30 Rue Jeanne Marvig, 31400 Toulouse",
+      "themes": "Association de l'art populaire péruvien à la culture littéraire française : Le Petit prince",
+      "technique": "Fresque murale",
+      "support": "Mur clotûre",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-025",
+    "kind": "graffiti",
+    "map": {
+      "title": "Planisphères",
+      "lat": 43.5827446,
+      "lng": 1.4371729,
+      "district": "Île du Ramier",
+      "image": "graffiti-025.webp"
+    },
+    "filters": {
+      "district": "Île du Ramier",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Planisphères",
+      "artist": "Reso & Wow123",
+      "year": "2016",
+      "district": "Île du Ramier",
+      "address": "Allée du Professeur Camille Soula, 31400 Toulouse",
+      "themes": "Abstrait",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Commande publique - Euro 2016 - Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-026",
+    "kind": "graffiti",
+    "map": {
+      "title": "Tous acteurs",
+      "lat": 43.5873301,
+      "lng": 1.4163343,
+      "district": "Fontaine Lestang",
+      "image": "graffiti-026.webp"
+    },
+    "filters": {
+      "district": "Fontaine Lestang",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Tous acteurs",
+      "artist": "Collectif Moonwalk",
+      "year": "2016",
+      "district": "Fontaine Lestang",
+      "address": "59 Rue Louis Vestrepain, 31100 Toulouse",
+      "themes": "Collaboration",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Foyer d'éducation populaire Etienne Billières & maison de quartier Fontaine-Lestang",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-027",
+    "kind": "graffiti",
+    "map": {
+      "title": "Maisons flottantes",
+      "lat": 43.6178124,
+      "lng": 1.4079378,
+      "district": "Sept Deniers",
+      "image": "graffiti-027.webp"
+    },
+    "filters": {
+      "district": "Sept Deniers",
+      "year": "2016",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Maisons flottantes",
+      "artist": "Korail",
+      "year": "2016",
+      "district": "Sept Deniers",
+      "address": "116 Route de Blagnac, 31200 Toulouse",
+      "themes": "Fresque surréaliste",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2016",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-028",
+    "kind": "graffiti",
+    "map": {
+      "title": "Le CAP",
+      "lat": 43.5640851,
+      "lng": 1.4702439,
+      "district": "Rangueil",
+      "image": "graffiti-028.webp"
+    },
+    "filters": {
+      "district": "Rangueil",
+      "year": "2017",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Le CAP",
+      "artist": "Maye & Reso & Mondé",
+      "year": "2017",
+      "district": "Rangueil",
+      "address": "75 Cr Rosalind Franklin, 31400 Toulouse",
+      "themes": "Mouvement - Musique - Science",
+      "technique": "Fresque murale",
+      "support": "Murs de la salle de spectacle : Le Cap",
+      "status": "Commande privée - Bayah Dezign",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-029",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sibérienne",
+      "lat": 43.5814881,
+      "lng": 1.4425561,
+      "district": "Empalot",
+      "image": "graffiti-029.webp"
+    },
+    "filters": {
+      "district": "Empalot",
+      "year": "2017",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Sibérienne",
+      "artist": "Hendrik Beikirch ECB",
+      "year": "2017",
+      "district": "Empalot",
+      "address": "17 Rue d'Antibes, 31400 Toulouse",
+      "themes": "Portrait des \"gens du peuple\"",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-030",
+    "kind": "graffiti",
+    "map": {
+      "title": "Six signatures",
+      "lat": 43.61117280000001,
+      "lng": 1.4383157,
+      "district": "Arnaud Bernard",
+      "image": "graffiti-030.webp"
+    },
+    "filters": {
+      "district": "Arnaud Bernard",
+      "year": "2017",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Six signatures",
+      "artist": "Truskool",
+      "year": "2017",
+      "district": "Arnaud Bernard",
+      "address": "3 Boulevard Lascrosses, 31000 Toulouse",
+      "themes": "Représentation de leur crew",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "30m de haut x 12m de large",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-031",
+    "kind": "graffiti",
+    "map": {
+      "title": "Les copains",
+      "lat": 43.5771884,
+      "lng": 1.4755345,
+      "district": "Montaudran",
+      "image": "graffiti-031.webp"
+    },
+    "filters": {
+      "district": "Montaudran",
+      "year": "2017",
+      "technique": "Graffiti",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Les copains",
+      "artist": "Reso",
+      "year": "2017",
+      "district": "Montaudran",
+      "address": "Espace Cobalt, 55 Avenue Louis Breguet, 31400 Toulouse",
+      "themes": "",
+      "technique": "Graffiti",
+      "support": "Mur",
+      "status": "Commande privée - 50Cinq",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-032",
+    "kind": "graffiti",
+    "map": {
+      "title": "Mur olympique",
+      "lat": 43.6164656,
+      "lng": 1.476632,
+      "district": "Argoulets",
+      "image": "graffiti-032.webp"
+    },
+    "filters": {
+      "district": "Argoulets",
+      "year": "2018",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Mur olympique",
+      "artist": "Snake",
+      "year": "2018",
+      "district": "Argoulets",
+      "address": "46 Chemin Cassaing, 31500 Toulouse",
+      "themes": "Le sport",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-033",
+    "kind": "graffiti",
+    "map": {
+      "title": "Motifs en relief",
+      "lat": 43.5770665,
+      "lng": 1.4372776,
+      "district": "Empalot",
+      "image": "graffiti-033.webp"
+    },
+    "filters": {
+      "district": "Empalot",
+      "year": "2018",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Motifs en relief",
+      "artist": "Der",
+      "year": "2018",
+      "district": "Empalot",
+      "address": "41 Allée Henri Sellier, 31400 Toulouse",
+      "themes": "Motifs en 3D - Calligraffiti",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-034",
+    "kind": "graffiti",
+    "map": {
+      "title": "Dualité-02",
+      "lat": 43.5774412,
+      "lng": 1.4386461,
+      "district": "Empalot",
+      "image": "graffiti-034.webp"
+    },
+    "filters": {
+      "district": "Empalot",
+      "year": "2018",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Dualité-02",
+      "artist": "Reso",
+      "year": "2018",
+      "district": "Empalot",
+      "address": "30 Allée Henri Sellier, 31400 Toulouse",
+      "themes": "Calligraphie - Abstrait - Portrait de femme représentant le symbole \"Silence, pas de bruit\"",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-035",
+    "kind": "graffiti",
+    "map": {
+      "title": "Chimères des Anges",
+      "lat": 43.6208852,
+      "lng": 1.4386464,
+      "district": "Négreneys",
+      "image": "graffiti-035.webp"
+    },
+    "filters": {
+      "district": "Négreneys",
+      "year": "2018",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Chimères des Anges",
+      "artist": "100Taur",
+      "year": "2018",
+      "district": "Négreneys",
+      "address": "15 Impasse des Anges, 3200 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Commande publique",
+      "dimensions": "65m de long x 6m de haut",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-036",
+    "kind": "graffiti",
+    "map": {
+      "title": "Pauvre tortue",
+      "lat": 43.6170337,
+      "lng": 1.4801832,
+      "district": "Argoulets",
+      "image": "graffiti-036.webp"
+    },
+    "filters": {
+      "district": "Argoulets",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Pauvre tortue",
+      "artist": "Korail",
+      "year": "2019",
+      "district": "Argoulets",
+      "address": "52 Rue Dinetard, 31500 Toulouse",
+      "themes": "Inspiration nature et son environnement",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-037",
+    "kind": "graffiti",
+    "map": {
+      "title": "Jungle Fever",
+      "lat": 43.6016595,
+      "lng": 1.4420689,
+      "district": "Capitole",
+      "image": "graffiti-037.webp"
+    },
+    "filters": {
+      "district": "Capitole",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Jungle Fever",
+      "artist": "Mademoiselle Kat",
+      "year": "2019",
+      "district": "Capitole",
+      "address": "5 Rue Sainte-Ursule, 31000 Toulouse",
+      "themes": "Monde féminin polymorphe",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Rose Béton 2019",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-038",
+    "kind": "graffiti",
+    "map": {
+      "title": "Loup",
+      "lat": 43.6016595,
+      "lng": 1.4420689,
+      "district": "Capitole",
+      "image": "graffiti-038.webp"
+    },
+    "filters": {
+      "district": "Capitole",
+      "year": "2015",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Loup",
+      "artist": "Nicolas Barrome & Amandine Urruty",
+      "year": "2015",
+      "district": "Capitole",
+      "address": "5 Rue Sainte-Ursule, 31000 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-039",
+    "kind": "graffiti",
+    "map": {
+      "title": "Oasis des tempêtes",
+      "lat": 43.5851788,
+      "lng": 1.4621457,
+      "district": "Pont des demoiselles",
+      "image": "graffiti-039.webp"
+    },
+    "filters": {
+      "district": "Pont des demoiselles",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Oasis des tempêtes",
+      "artist": "Mademoiselle Kat",
+      "year": "2019",
+      "district": "Pont des demoiselles",
+      "address": "21 Boulevard de la Méditerranée, 31400 Toulouse",
+      "themes": "Référence à Toulouse - Histoire de l'aéropostale vers le Brésil",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2019",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-040",
+    "kind": "graffiti",
+    "map": {
+      "title": "Totem de volatiles",
+      "lat": 43.5803356,
+      "lng": 1.4411727,
+      "district": "Empalot",
+      "image": "graffiti-040.webp"
+    },
+    "filters": {
+      "district": "Empalot",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Totem de volatiles",
+      "artist": "Ceet",
+      "year": "2019",
+      "district": "Empalot",
+      "address": "19 Rue de Cannes, 31400 Toulouse",
+      "themes": "Petits poussins colorés : Chicanos",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "44m de haut",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-041",
+    "kind": "graffiti",
+    "map": {
+      "title": "Vagues florales",
+      "lat": 43.6084953,
+      "lng": 1.4709126,
+      "district": "Soupetard",
+      "image": "graffiti-041.webp"
+    },
+    "filters": {
+      "district": "Soupetard",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Vagues florales",
+      "artist": "Soone",
+      "year": "2019",
+      "district": "Soupetard",
+      "address": "2 Rue Jean Castilhon, 31500 Toulouse",
+      "themes": "Freque florale",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-042",
+    "kind": "graffiti",
+    "map": {
+      "title": "Ballet coloré",
+      "lat": 43.5644093,
+      "lng": 1.3991801,
+      "district": "Bellefontaine",
+      "image": "graffiti-042.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Ballet coloré",
+      "artist": "Momo",
+      "year": "2019",
+      "district": "Bellefontaine",
+      "address": "1 Place Martin Luther Kink, 31100 Toulouse",
+      "themes": "Abstrait",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2019",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-043",
+    "kind": "graffiti",
+    "map": {
+      "title": "Fresque collaborative",
+      "lat": 43.6159999,
+      "lng": 1.4186755,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-043.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2019",
+      "technique": "Graffiti",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Fresque collaborative",
+      "artist": "Azek & Dely & Der & Lenz & Padre & Reso & Sike & Snake & Soone & 2pon",
+      "year": "2019",
+      "district": "Ponts Jumeaux",
+      "address": "2 Château Mendelssohn, 31200 Toulouse",
+      "themes": "",
+      "technique": "Graffiti",
+      "support": "Mur anti-bruit rocade",
+      "status": "Commande publique",
+      "dimensions": "236m de long divisé en 10 séquences de 23m",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-044",
+    "kind": "graffiti",
+    "map": {
+      "title": "Bataille de Toulouse",
+      "lat": 43.5963684,
+      "lng": 1.4787449,
+      "district": "Château de l'Hers",
+      "image": "graffiti-044.webp"
+    },
+    "filters": {
+      "district": "Château de l'Hers",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Bataille de Toulouse",
+      "artist": "Snake",
+      "year": "2019",
+      "district": "Château de l'Hers",
+      "address": "153 Avenue Raymond Naves, 31500 Toulouse",
+      "themes": "Référence à Toulouse",
+      "technique": "Fresque murale",
+      "support": "Mur clotûre",
+      "status": "Commande publique",
+      "dimensions": "80m de long",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-045",
+    "kind": "graffiti",
+    "map": {
+      "title": "Géométrie colorée-06",
+      "lat": 43.59839239999999,
+      "lng": 1.450983,
+      "district": "Saint-Etienne",
+      "image": "graffiti-045.webp"
+    },
+    "filters": {
+      "district": "Saint-Etienne",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Géométrie colorée-06",
+      "artist": "Hense",
+      "year": "2019",
+      "district": "Saint-Etienne",
+      "address": "6 Rue Sainte-Anne, 31000 Toulouse",
+      "themes": "Abstrait",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2019",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-046",
+    "kind": "graffiti",
+    "map": {
+      "title": "Patchwork lettres et motifs",
+      "lat": 43.6025931,
+      "lng": 1.4372373,
+      "district": "Capitole",
+      "image": "graffiti-046.webp"
+    },
+    "filters": {
+      "district": "Capitole",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Patchwork lettres et motifs",
+      "artist": "Jeroen Erosie",
+      "year": "2019",
+      "district": "Capitole",
+      "address": "33 Rue des Blanchers, 31000 Toulouse",
+      "themes": "Lettrage et formes abstraites",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Rose Béton 2019",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-047",
+    "kind": "graffiti",
+    "map": {
+      "title": "Solve your problems",
+      "lat": 43.5615164,
+      "lng": 1.4710207,
+      "district": "Rangueil",
+      "image": "graffiti-047.webp"
+    },
+    "filters": {
+      "district": "Rangueil",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Solve your problems",
+      "artist": "Rero",
+      "year": "2019",
+      "district": "Rangueil",
+      "address": "Cours Rosalind Fracklin, 31400 Toulouse",
+      "themes": "Mettres en lettres capitales",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Rose Béton 2019",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-048",
+    "kind": "graffiti",
+    "map": {
+      "title": "Wonder woman",
+      "lat": 43.56216,
+      "lng": 1.3979767,
+      "district": "Bellefontaine",
+      "image": "graffiti-048.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Wonder woman",
+      "artist": "BigDaddy Moon",
+      "year": "2019",
+      "district": "Bellefontaine",
+      "address": "Place Niki de St Phalle, 31100 Toulouse",
+      "themes": "Les femmes",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Coop'IB",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-049",
+    "kind": "graffiti",
+    "map": {
+      "title": "La tête haute",
+      "lat": 43.5618442,
+      "lng": 1.3976347,
+      "district": "Bellefontaine",
+      "image": "graffiti-049.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "2020",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "La tête haute",
+      "artist": "Sismik & Azot",
+      "year": "2020",
+      "district": "Bellefontaine",
+      "address": "1 Passage André Maurois, 31100 Toulouse",
+      "themes": "La place de la femme dans l'espace public",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Coop'IB",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-050",
+    "kind": "graffiti",
+    "map": {
+      "title": "Chicanos cosmonos",
+      "lat": 43.61655589999999,
+      "lng": 1.4172495,
+      "district": "Sept Deniers",
+      "image": "graffiti-050.webp"
+    },
+    "filters": {
+      "district": "Sept Deniers",
+      "year": "2021",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Chicanos cosmonos",
+      "artist": "Ceet",
+      "year": "2021",
+      "district": "Sept Deniers",
+      "address": "87 Rue Jean Gayral, 31200 Toulouse",
+      "themes": "Petits poussins colorés : Chicanos",
+      "technique": "Fresque murale",
+      "support": "Murs d'une usine",
+      "status": "Commande privée - Usine d'électricité",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-051",
+    "kind": "graffiti",
+    "map": {
+      "title": "Fresque collaborative",
+      "lat": 43.6133447,
+      "lng": 1.4660766,
+      "district": "Jolimont",
+      "image": "graffiti-051.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "year": "2021",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Fresque collaborative",
+      "artist": "Collectif Le Petit Graff",
+      "year": "2021",
+      "district": "Jolimont",
+      "address": "12 Aveue Henri Guillaumet, 31500 Toulouse",
+      "themes": "Référence à Toulouse",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-052",
+    "kind": "graffiti",
+    "map": {
+      "title": "Mix-Cities",
+      "lat": 43.5644093,
+      "lng": 1.3991801,
+      "district": "Bellefontaine",
+      "image": "graffiti-052.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "2021",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Mix-Cities",
+      "artist": "",
+      "year": "2021",
+      "district": "Bellefontaine",
+      "address": "1 Place Martin Luther Kink, 31100 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-053",
+    "kind": "graffiti",
+    "map": {
+      "title": "Mur de la gloire",
+      "lat": 43.609338,
+      "lng": 1.469829,
+      "district": "Soupetard",
+      "image": "graffiti-053.webp"
+    },
+    "filters": {
+      "district": "Soupetard",
+      "year": "2021",
+      "technique": "Graffiti",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Mur de la gloire",
+      "artist": "Julia Forma",
+      "year": "2021",
+      "district": "Soupetard",
+      "address": "Impasse de Soupetard, 31200 Toulouse",
+      "themes": "Fleurs",
+      "technique": "Graffiti",
+      "support": "Mur de clôture",
+      "status": "Collaboration avec le foyer de Soupetard",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-054",
+    "kind": "graffiti",
+    "map": {
+      "title": "Le Brochet",
+      "lat": 43.6015204,
+      "lng": 1.4571988,
+      "district": "Moscou",
+      "image": "graffiti-054.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Le Brochet",
+      "artist": "Sandrot",
+      "year": "2022",
+      "district": "Moscou",
+      "address": "5 boulevard de la gare, 31500 Toulouse",
+      "themes": "Représentation du canal du midi",
+      "technique": "Fresque murale",
+      "support": "Berges Canal du midi",
+      "status": "Commande pulique",
+      "dimensions": "64m de long",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-055",
+    "kind": "graffiti",
+    "map": {
+      "title": "Baleine en lévitation",
+      "lat": 43.61282569999999,
+      "lng": 1.4193974,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-055.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Baleine en lévitation",
+      "artist": "Reso & Bonim & Wow",
+      "year": "2022",
+      "district": "Ponts Jumeaux",
+      "address": "21 Boulevard de Suisse, 31200 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Festival Mister Freeze 2022",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-056",
+    "kind": "graffiti",
+    "map": {
+      "title": "Caput Mortuum Roseus",
+      "lat": 43.61282569999999,
+      "lng": 1.4193974,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-056.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Caput Mortuum Roseus",
+      "artist": "Korail",
+      "year": "2022",
+      "district": "Ponts Jumeaux",
+      "address": "21 Boulevard de Suisse, 31200 Toulouse",
+      "themes": "Symbolise la sacralisation de l'argent - Montre la fragilité et la fugacité de la vie",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Festival Mister Freeze 2022",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-057",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6175597,
+      "lng": 1.4205713,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-057.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Reso",
+      "year": "2022",
+      "district": "Ponts Jumeaux",
+      "address": "3 Rue Ferdinant Lasalle, 31200 Toulouse",
+      "themes": "Abstrait",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "9ème édition Mister Freeze",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-058",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6175597,
+      "lng": 1.4205713,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-058.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2022",
+      "technique": "Graffiti",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Julia Forma",
+      "year": "2022",
+      "district": "Ponts Jumeaux",
+      "address": "3 Rue Ferdinant Lasalle, 31200 Toulouse",
+      "themes": "Les danseuses",
+      "technique": "Graffiti",
+      "support": "Façade",
+      "status": "Privé - La Maison de la peinture",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-059",
+    "kind": "graffiti",
+    "map": {
+      "title": "Pianguar",
+      "lat": 43.6178272,
+      "lng": 1.4209002,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-059.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Pianguar",
+      "artist": "Nandy Mondragon",
+      "year": "2022",
+      "district": "Ponts Jumeaux",
+      "address": "8 Rue Ferdinant Lasalle, 31200 Toulouse",
+      "themes": "Pianguar",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "9ème édition Mister Freeze",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-060",
+    "kind": "graffiti",
+    "map": {
+      "title": "Mesdames",
+      "lat": 43.56104699999999,
+      "lng": 1.3963665,
+      "district": "Bellefontaine",
+      "image": "graffiti-060.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Mesdames",
+      "artist": "Maye & Mondé",
+      "year": "2022",
+      "district": "Bellefontaine",
+      "address": "30 Cheminement le Tintoret, 31000 Toulouse",
+      "themes": "La place de la femme dans l'espace public",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Coop'IB",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-061",
+    "kind": "graffiti",
+    "map": {
+      "title": "Libre arbitre",
+      "lat": 43.5662931,
+      "lng": 1.3928184,
+      "district": "Bellefontaine",
+      "image": "graffiti-061.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Libre arbitre",
+      "artist": "Snake",
+      "year": "2022",
+      "district": "Bellefontaine",
+      "address": "1 Avenue du Mirail, 31100 Toulouse",
+      "themes": "La place de la femme dans l'espace public",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Coop'IB",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-062",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.61282569999999,
+      "lng": 1.4193974,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-062.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "SWD",
+      "year": "2022",
+      "district": "Ponts Jumeaux",
+      "address": "21 Boulevard de Suisse, 31200 Toulouse",
+      "themes": "La tribu des fleurs",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Festival Mister Freeze 2022",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-063",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.61282569999999,
+      "lng": 1.4193974,
+      "district": "Ponts Jumeaux",
+      "image": "graffiti-063.webp"
+    },
+    "filters": {
+      "district": "Ponts Jumeaux",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Afat.one",
+      "year": "2022",
+      "district": "Ponts Jumeaux",
+      "address": "21 Boulevard de Suisse, 31200 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Festival Mister Freeze 2022",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-064",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6209027,
+      "lng": 1.4509487,
+      "district": "Bonnefoy",
+      "image": "graffiti-064.webp"
+    },
+    "filters": {
+      "district": "Bonnefoy",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Oblique 31",
+      "year": "2022",
+      "district": "Bonnefoy",
+      "address": "28 Rue Michel Ange, 31200 Toulouse",
+      "themes": "Abstrait",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-065",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6143059,
+      "lng": 1.4509345,
+      "district": "Marengo",
+      "image": "graffiti-065.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Mite",
+      "year": "2022",
+      "district": "Marengo",
+      "address": "1 Avenue de Lyon, 31500 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Sous un pont chemin de fer",
+      "status": "Festival Bayart's Street 2022",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-066",
+    "kind": "graffiti",
+    "map": {
+      "title": "L'éclaircie",
+      "lat": 43.5782147,
+      "lng": 1.3948874,
+      "district": "Mirail",
+      "image": "graffiti-066.webp"
+    },
+    "filters": {
+      "district": "Mirail",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "L'éclaircie",
+      "artist": "Boris Veyret",
+      "year": "2023",
+      "district": "Mirail",
+      "address": "Impasse du Mirailhon, 31100 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique - Toulouse Métropole habitat - A&B MCR Architectes",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-067",
+    "kind": "graffiti",
+    "map": {
+      "title": "Chiara",
+      "lat": 43.565151,
+      "lng": 1.394482,
+      "district": "Bellefontaine",
+      "image": "graffiti-067.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Chiara",
+      "artist": "C215",
+      "year": "2023",
+      "district": "Bellefontaine",
+      "address": "11 Passage Louis Pergaud, 31100 Toulouse",
+      "themes": "Hommage à l'Ukraine",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "17m de haut",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-068",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5832972,
+      "lng": 1.434048,
+      "district": "Île du Ramier",
+      "image": "graffiti-068.webp"
+    },
+    "filters": {
+      "district": "Île du Ramier",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Mondé",
+      "year": "2023",
+      "district": "Île du Ramier",
+      "address": "Stadium Toulouse, 31400 Toulouse",
+      "themes": "Coupe du monde Rugby",
+      "technique": "Fresque murale",
+      "support": "Piliers de pont",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-069",
+    "kind": "graffiti",
+    "map": {
+      "title": "Chasse 2.0",
+      "lat": 43.6154456,
+      "lng": 1.4505135,
+      "district": "Marengo",
+      "image": "graffiti-069.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Chasse 2.0",
+      "artist": "Tremos",
+      "year": "2023",
+      "district": "Marengo",
+      "address": "Rue des Jumeaux, 31200 Toulouse",
+      "themes": "Totem : Animaux - Plantes - Pouvoir rituel",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Festival Latino Graff 2023",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-070",
+    "kind": "graffiti",
+    "map": {
+      "title": "Latino Graff 2023",
+      "lat": 43.6154456,
+      "lng": 1.4505135,
+      "district": "Marengo",
+      "image": "graffiti-070.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Latino Graff 2023",
+      "artist": "Roseta & Jotape",
+      "year": "2023",
+      "district": "Marengo",
+      "address": "Rue des Jumeaux, 31200 Toulouse",
+      "themes": "Totem : Animaux - Plantes - Pouvoir rituel",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Festival Latino Graff 2023",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-071",
+    "kind": "graffiti",
+    "map": {
+      "title": "Fresques collaborative",
+      "lat": 43.6154456,
+      "lng": 1.4505135,
+      "district": "Marengo",
+      "image": "graffiti-071.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Fresques collaborative",
+      "artist": "Imer",
+      "year": "2023",
+      "district": "Marengo",
+      "address": "Rue des Jumeaux, 31200 Toulouse",
+      "themes": "Totem : Animaux - Plantes - Pouvoir rituel",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Festival Latino Graff 2023",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-072",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6154456,
+      "lng": 1.4505135,
+      "district": "Marengo",
+      "image": "graffiti-072.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "",
+      "year": "2023",
+      "district": "Marengo",
+      "address": "Rue des Jumeaux, 31200 Toulouse",
+      "themes": "Totem : Animaux - Plantes - Pouvoir rituel",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Festival Latino Graff 2023",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-073",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.59254180000001,
+      "lng": 1.4670956,
+      "district": "Côte Pavée",
+      "image": "graffiti-073.webp"
+    },
+    "filters": {
+      "district": "Côte Pavée",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Julia Forma & Reso",
+      "year": "2023",
+      "district": "Côte Pavée",
+      "address": "130 Avenue Jean Rieux, 31500 Toulouse",
+      "themes": "La femme",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande privée",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-074",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.59254180000001,
+      "lng": 1.4670956,
+      "district": "Côte Pavée",
+      "image": "graffiti-074.webp"
+    },
+    "filters": {
+      "district": "Côte Pavée",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Collectif Mister Freeze",
+      "year": "2023",
+      "district": "Côte Pavée",
+      "address": "130 Avenue Jean Rieux, 31500 Toulouse",
+      "themes": "Lien intergénérationnel",
+      "technique": "Fresque murale",
+      "support": "Mur de la Maison des Petites Sœurs des Pauvres",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-075",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5760877,
+      "lng": 1.4797195,
+      "district": "Montaudran",
+      "image": "graffiti-075.webp"
+    },
+    "filters": {
+      "district": "Montaudran",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "",
+      "year": "2023",
+      "district": "Montaudran",
+      "address": "70 Chemin Carrosse, 31400 Toulouse",
+      "themes": "Abstrait",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-076",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5959718,
+      "lng": 1.4560374,
+      "district": "Port Saint-Sauveur",
+      "image": "graffiti-076.webp"
+    },
+    "filters": {
+      "district": "Port Saint-Sauveur",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Forma Julia",
+      "year": "2023",
+      "district": "Port Saint-Sauveur",
+      "address": "7 Port Saint-Sauveur, 31400 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Grille garage",
+      "status": "Mister Freeze 2023",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-077",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5959718,
+      "lng": 1.4560374,
+      "district": "Port Saint-Sauveur",
+      "image": "graffiti-077.webp"
+    },
+    "filters": {
+      "district": "Port Saint-Sauveur",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Mak Art",
+      "year": "2023",
+      "district": "Port Saint-Sauveur",
+      "address": "7 Port Saint-Sauveur, 31400 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Grille garage",
+      "status": "Mister Freeze 2023",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-078",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5959718,
+      "lng": 1.4560374,
+      "district": "Port Saint-Sauveur",
+      "image": "graffiti-078.webp"
+    },
+    "filters": {
+      "district": "Port Saint-Sauveur",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Tank",
+      "year": "2023",
+      "district": "Port Saint-Sauveur",
+      "address": "7 Port Saint-Sauveur, 31400 Toulouse",
+      "themes": "Pompiers",
+      "technique": "Fresque murale",
+      "support": "Grille garage",
+      "status": "Mister Freeze 2023",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-079",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5959718,
+      "lng": 1.4560374,
+      "district": "Port Saint-Sauveur",
+      "image": "graffiti-079.webp"
+    },
+    "filters": {
+      "district": "Port Saint-Sauveur",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Géraldine Gaubert",
+      "year": "2023",
+      "district": "Port Saint-Sauveur",
+      "address": "7 Port Saint-Sauveur, 31400 Toulouse",
+      "themes": "Pompiers",
+      "technique": "Fresque murale",
+      "support": "Grille garage",
+      "status": "Mister Freeze 2023",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-080",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5959718,
+      "lng": 1.4560374,
+      "district": "Port Saint-Sauveur",
+      "image": "graffiti-080.webp"
+    },
+    "filters": {
+      "district": "Port Saint-Sauveur",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "VRAI"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Mathieu 1976",
+      "year": "2023",
+      "district": "Port Saint-Sauveur",
+      "address": "7 Port Saint-Sauveur, 31400 Toulouse",
+      "themes": "Pompiers",
+      "technique": "Fresque murale",
+      "support": "Grille garage",
+      "status": "Mister Freeze 2023",
+      "dimensions": "",
+      "covered": "VRAI"
+    }
+  },
+  {
+    "id": "graffiti-081",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5959718,
+      "lng": 1.4560374,
+      "district": "Port Saint-Sauveur",
+      "image": "graffiti-081.webp"
+    },
+    "filters": {
+      "district": "Port Saint-Sauveur",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Gorg",
+      "year": "2023",
+      "district": "Port Saint-Sauveur",
+      "address": "7 Port Saint-Sauveur, 31400 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Grille garage",
+      "status": "Mister Freeze 2023",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-082",
+    "kind": "graffiti",
+    "map": {
+      "title": "One Love",
+      "lat": 43.5936263,
+      "lng": 1.4066037,
+      "district": "La Cépière",
+      "image": "graffiti-082.webp"
+    },
+    "filters": {
+      "district": "La Cépière",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "One Love",
+      "artist": "Mondé",
+      "year": "2023",
+      "district": "La Cépière",
+      "address": "2 Avenue de Lardenne, 31100 Toulouse",
+      "themes": "Abstrait et Calligraphie",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande privée - Vinci Immobilier pour la charte 1 immeuble = 1 œuvre",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-083",
+    "kind": "graffiti",
+    "map": {
+      "title": "Moussa",
+      "lat": 43.5840732,
+      "lng": 1.4491021,
+      "district": "St Michel",
+      "image": "graffiti-083.webp"
+    },
+    "filters": {
+      "district": "St Michel",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Moussa",
+      "artist": "Hopare",
+      "year": "2024",
+      "district": "St Michel",
+      "address": "11 Boulevard André Delacourtie, 31400 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Festival LayUp 2024",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-084",
+    "kind": "graffiti",
+    "map": {
+      "title": "Les Amidonnières",
+      "lat": 43.6063977,
+      "lng": 1.4208151,
+      "district": "Amidonniers",
+      "image": "graffiti-084.webp"
+    },
+    "filters": {
+      "district": "Amidonniers",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Les Amidonnières",
+      "artist": "Korail",
+      "year": "2024",
+      "district": "Amidonniers",
+      "address": "71 bis Rue des Amidonniers, 31000 Toulouse",
+      "themes": "Référence à Toulouse - L'histoire du quartier",
+      "technique": "Fresque murale",
+      "support": "Mur pignon",
+      "status": "Commande publique",
+      "dimensions": "92 m²",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-085",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.612356276486935,
+      "lng": 1.4641812235606588,
+      "district": "Jolimont",
+      "image": "graffiti-085.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "",
+      "year": "2019",
+      "district": "Jolimont",
+      "address": "12 Rue Johannes Kepler, 31500 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Clôture",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-086",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5636088,
+      "lng": 1.3981213,
+      "district": "Bellefontaine",
+      "image": "graffiti-086.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "",
+      "year": "",
+      "district": "Bellefontaine",
+      "address": "5 Rue André Maurois, 31100 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-087",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6201551,
+      "lng": 1.4459934,
+      "district": "Négreneys",
+      "image": "graffiti-087.webp"
+    },
+    "filters": {
+      "district": "Négreneys",
+      "year": "",
+      "technique": "Graffiti",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "",
+      "year": "",
+      "district": "Négreneys",
+      "address": "75 Rue Pierre Cazeneuve, 31200 Toulouse",
+      "themes": "Acheminement postal",
+      "technique": "Graffiti",
+      "support": "Wagons",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-088",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.56438319999999,
+      "lng": 1.4487333,
+      "district": "Pech David",
+      "image": "graffiti-088.webp"
+    },
+    "filters": {
+      "district": "Pech David",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Miadana",
+      "year": "2023",
+      "district": "Pech David",
+      "address": "61 Chemin des Côtés de Pech David, 31400 Toulouse",
+      "themes": "La diversité",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Commande publique",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-089",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5638923,
+      "lng": 1.4196912,
+      "district": "La Fourguette",
+      "image": "graffiti-089.webp"
+    },
+    "filters": {
+      "district": "La Fourguette",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Ledania",
+      "year": "2024",
+      "district": "La Fourguette",
+      "address": "39 Rue Gironis, 31100 Toulouse",
+      "themes": "De l'autre côté",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Festival Latino Graff 2024",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-090",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5638923,
+      "lng": 1.4196912,
+      "district": "La Fourguette",
+      "image": "graffiti-090.webp"
+    },
+    "filters": {
+      "district": "La Fourguette",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Sakoasko",
+      "year": "2024",
+      "district": "La Fourguette",
+      "address": "39 Rue Gironis, 31100 Toulouse",
+      "themes": "De l'autre côté",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Festival Latino Graff 2024",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-091",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5638923,
+      "lng": 1.4196912,
+      "district": "La Fourguette",
+      "image": "graffiti-091.webp"
+    },
+    "filters": {
+      "district": "La Fourguette",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Eva Bracamontes",
+      "year": "2024",
+      "district": "La Fourguette",
+      "address": "39 Rue Gironis, 31100 Toulouse",
+      "themes": "De l'autre côté",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Festival Latino Graff 2024",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-092",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5634993,
+      "lng": 1.4180911,
+      "district": "La Fourguette",
+      "image": "graffiti-092.webp"
+    },
+    "filters": {
+      "district": "La Fourguette",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Nats Garu",
+      "year": "2024",
+      "district": "La Fourguette",
+      "address": "40 Rue Gironis, 31100 Toulouse",
+      "themes": "De l'autre côté",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Festival Latino Graff 2024",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-093",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5634993,
+      "lng": 1.4180911,
+      "district": "La Fourguette",
+      "image": "graffiti-093.webp"
+    },
+    "filters": {
+      "district": "La Fourguette",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Yeye Torres",
+      "year": "2024",
+      "district": "La Fourguette",
+      "address": "41 Rue Gironis, 31100 Toulouse",
+      "themes": "De l'autre côté",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "Festival Latino Graff 2024",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-094",
+    "kind": "graffiti",
+    "map": {
+      "title": "I Peat",
+      "lat": 43.5785212,
+      "lng": 1.4006552,
+      "district": "Mirail",
+      "image": "graffiti-094.webp"
+    },
+    "filters": {
+      "district": "Mirail",
+      "year": "2025",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "I Peat",
+      "artist": "Yeye Torres",
+      "year": "2025",
+      "district": "Mirail",
+      "address": "Amphi C, 5 Allée Antonio Machado, 31100 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Festival Latino Graff 2025",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-095",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6017512,
+      "lng": 1.4076676,
+      "district": "La Cartoucherie",
+      "image": "graffiti-095.webp"
+    },
+    "filters": {
+      "district": "La Cartoucherie",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Lady M",
+      "year": "2024",
+      "district": "La Cartoucherie",
+      "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-096",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6018456,
+      "lng": 1.4070426,
+      "district": "La Cartoucherie",
+      "image": "graffiti-096.webp"
+    },
+    "filters": {
+      "district": "La Cartoucherie",
+      "year": "2025",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Julia Forma",
+      "year": "2025",
+      "district": "La Cartoucherie",
+      "address": "11 Place de la Charte des Libertés Communales, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-097",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6017519,
+      "lng": 1.4076676,
+      "district": "La Cartoucherie",
+      "image": "graffiti-097.webp"
+    },
+    "filters": {
+      "district": "La Cartoucherie",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Nefrit",
+      "year": "2024",
+      "district": "La Cartoucherie",
+      "address": "12 Place de la Charte des Libertés Communales, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-098",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6018456,
+      "lng": 1.4070426,
+      "district": "La Cartoucherie",
+      "image": "graffiti-098.webp"
+    },
+    "filters": {
+      "district": "La Cartoucherie",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "SWD",
+      "year": "2024",
+      "district": "La Cartoucherie",
+      "address": "13 Place de la Charte des Libertés Communales, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-099",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6017519,
+      "lng": 1.4076676,
+      "district": "La Cartoucherie",
+      "image": "graffiti-099.webp"
+    },
+    "filters": {
+      "district": "La Cartoucherie",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Nubian",
+      "year": "2024",
+      "district": "La Cartoucherie",
+      "address": "14 Place de la Charte des Libertés Communales, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-100",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6018456,
+      "lng": 1.4070426,
+      "district": "La Cartoucherie",
+      "image": "graffiti-100.webp"
+    },
+    "filters": {
+      "district": "La Cartoucherie",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Mr. Phaz",
+      "year": "2024",
+      "district": "La Cartoucherie",
+      "address": "15 Place de la Charte des Libertés Communales, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-101",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6017519,
+      "lng": 1.4076676,
+      "district": "La Cartoucherie",
+      "image": "graffiti-101.webp"
+    },
+    "filters": {
+      "district": "La Cartoucherie",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Lima Lima",
+      "year": "2024",
+      "district": "La Cartoucherie",
+      "address": "16 Place de la Charte des Libertés Communales, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-102",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6018456,
+      "lng": 1.4070426,
+      "district": "La Cartoucherie",
+      "image": "graffiti-102.webp"
+    },
+    "filters": {
+      "district": "La Cartoucherie",
+      "year": "2024",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Mahnkloix",
+      "year": "2024",
+      "district": "La Cartoucherie",
+      "address": "17 Place de la Charte des Libertés Communales, 31300 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-103",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.6238625,
+      "lng": 1.478507,
+      "district": "Argoulets",
+      "image": "graffiti-103.webp"
+    },
+    "filters": {
+      "district": "Argoulets",
+      "year": "2025",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Tysba",
+      "year": "2025",
+      "district": "Argoulets",
+      "address": "7 Chemin du Verdon, 31500 Toulouse",
+      "themes": "Skateboard",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "",
+      "dimensions": "40m de long et 7 m de haut",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-104",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5675243,
+      "lng": 1.4664815,
+      "district": "Rangueil",
+      "image": "graffiti-104.webp"
+    },
+    "filters": {
+      "district": "Rangueil",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Miadana",
+      "year": "2022",
+      "district": "Rangueil",
+      "address": "118 Route de Narbonne, 31400 Toulouse",
+      "themes": "Nature",
+      "technique": "Fresque murale",
+      "support": "Muret",
+      "status": "Actions de l'asso PLASMA",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-105",
+    "kind": "graffiti",
+    "map": {
+      "title": "Un vent de Malice",
+      "lat": 43.5632619,
+      "lng": 1.395963,
+      "district": "Bellefontaine",
+      "image": "graffiti-105.webp"
+    },
+    "filters": {
+      "district": "Bellefontaine",
+      "year": "2025",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Un vent de Malice",
+      "artist": "Vinie",
+      "year": "2025",
+      "district": "Bellefontaine",
+      "address": "24 Passage Albert Camus, 31100 Toulouse",
+      "themes": "La place de la femme dans l'espace public",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Coop'IB",
+      "dimensions": "21m de haut",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-106",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5876157,
+      "lng": 1.4609009,
+      "district": "Pont des demoiselles",
+      "image": "graffiti-106.webp"
+    },
+    "filters": {
+      "district": "Pont des demoiselles",
+      "year": "2025",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "CEET",
+      "year": "2025",
+      "district": "Pont des demoiselles",
+      "address": "Pont des Demoiselles, 31400 Toulouse",
+      "themes": "Hommage à ses amis décédés",
+      "technique": "Fresque murale",
+      "support": "Sous un pont",
+      "status": "",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-107",
+    "kind": "graffiti",
+    "map": {
+      "title": "De la nature au cosmos, une œuvre entre deux mondes",
+      "lat": 43.5579171,
+      "lng": 1.4475414,
+      "district": "Pech David",
+      "image": "graffiti-107.webp"
+    },
+    "filters": {
+      "district": "Pech David",
+      "year": "2025",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "De la nature au cosmos, une œuvre entre deux mondes",
+      "artist": "Woizo, Opéra",
+      "year": "2025",
+      "district": "Pech David",
+      "address": "85 Chemin des Côtes de Pech David, 31400 Toulouse",
+      "themes": "Patrimoine de la ville",
+      "technique": "Fresque murale",
+      "support": "Façade du château d'eau",
+      "status": "Commande pulique",
+      "dimensions": "7 m de haut et 53,38m de large",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-108",
+    "kind": "graffiti",
+    "map": {
+      "title": "Fresque collective",
+      "lat": 43.5821133,
+      "lng": 1.4146713,
+      "district": "Bagatelle",
+      "image": "graffiti-108.webp"
+    },
+    "filters": {
+      "district": "Bagatelle",
+      "year": "2025",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Fresque collective",
+      "artist": "Ela Rincon, CRETO, Dinho Bento, Heitor Corrêa, Emyarts",
+      "year": "2025",
+      "district": "Bagatelle",
+      "address": "21 Rue Jules Amilhau, 31100 Toulouse",
+      "themes": "La forêt renaît",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Festival Latino Graff 2025",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-109",
+    "kind": "graffiti",
+    "map": {
+      "title": "Le timbre",
+      "lat": 43.6258968,
+      "lng": 1.4337876,
+      "district": "Barrière de Paris",
+      "image": "graffiti-109.webp"
+    },
+    "filters": {
+      "district": "Barrière de Paris",
+      "year": "2025",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Le timbre",
+      "artist": "Onesiker, Xers, Mistr",
+      "year": "2025",
+      "district": "Barrière de Paris",
+      "address": "165 Avenue des Minimes, 31200 Toulouse",
+      "themes": "Timbre",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Commande privée",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-110",
+    "kind": "graffiti",
+    "map": {
+      "title": "Ma thèse sur un mur",
+      "lat": 43.5769268,
+      "lng": 1.4002752,
+      "district": "Mirail",
+      "image": "graffiti-110.webp"
+    },
+    "filters": {
+      "district": "Mirail",
+      "year": "2019",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Ma thèse sur un mur",
+      "artist": "Heitor Corrêa",
+      "year": "2019",
+      "district": "Mirail",
+      "address": "5 Allée Antonio Machado, 31058 Toulouse",
+      "themes": "La santé des femmes",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Commande Guayabo Colectivo",
+      "dimensions": "6 x 14 m",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-111",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5769268,
+      "lng": 1.4002752,
+      "district": "Mirail",
+      "image": "graffiti-111.webp"
+    },
+    "filters": {
+      "district": "Mirail",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Smarteeh, Rwann",
+      "year": "2023",
+      "district": "Mirail",
+      "address": "5 Allée Antonio Machado, 31058 Toulouse",
+      "themes": "Univers du sport",
+      "technique": "Fresque murale",
+      "support": "Pylône",
+      "status": "Commande Université Jean Jaurés Toulouse pour le SCASC ( Service Commun d'Action Sociale et Culturelle)",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-112",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5769268,
+      "lng": 1.4002752,
+      "district": "Mirail",
+      "image": "graffiti-112.webp"
+    },
+    "filters": {
+      "district": "Mirail",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Smarteeh",
+      "year": "2023",
+      "district": "Mirail",
+      "address": "5 Allée Antonio Machado, 31058 Toulouse",
+      "themes": "Entre la peinture et la littérature",
+      "technique": "Fresque murale",
+      "support": "Façade",
+      "status": "Commande Université Jean Jaurés Toulouse pour le SCASC ( Service Commun d'Action Sociale et Culturelle)",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-113",
+    "kind": "graffiti",
+    "map": {
+      "title": "Le faiseur du nuage",
+      "lat": 43.5769268,
+      "lng": 1.4002752,
+      "district": "Mirail",
+      "image": "graffiti-113.webp"
+    },
+    "filters": {
+      "district": "Mirail",
+      "year": "2023",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Le faiseur du nuage",
+      "artist": "Smarteeh, Rwann",
+      "year": "2023",
+      "district": "Mirail",
+      "address": "5 Allée Antonio Machado, 31058 Toulouse",
+      "themes": "",
+      "technique": "Fresque murale",
+      "support": "Pylône",
+      "status": "Commande Université Jean Jaurés Toulouse pour le SCASC ( Service Commun d'Action Sociale et Culturelle)",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  },
+  {
+    "id": "graffiti-114",
+    "kind": "graffiti",
+    "map": {
+      "title": "Sans titre",
+      "lat": 43.5769268,
+      "lng": 1.4002752,
+      "district": "Mirail",
+      "image": "graffiti-114.webp"
+    },
+    "filters": {
+      "district": "Mirail",
+      "year": "2022",
+      "technique": "Fresque murale",
+      "covered": "FAUX"
+    },
+    "detail": {
+      "title": "Sans titre",
+      "artist": "Smarteeh",
+      "year": "2022",
+      "district": "Mirail",
+      "address": "5 Allée Antonio Machado, 31058 Toulouse",
+      "themes": "SCASC",
+      "technique": "Fresque murale",
+      "support": "Mur",
+      "status": "Commande Université Jean Jaurés Toulouse pour le SCASC ( Service Commun d'Action Sociale et Culturelle)",
+      "dimensions": "",
+      "covered": "FAUX"
+    }
+  }
+]

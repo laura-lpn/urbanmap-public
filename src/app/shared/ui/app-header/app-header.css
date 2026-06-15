@@ -1,0 +1,33 @@
+:host {
+  display: block;
+  position: relative;
+  z-index: 50;
+}
+
+a {
+  text-decoration: none;
+}
+
+.brand-link {
+  color: inherit;
+}
+
+nav a {
+  white-space: nowrap;
+  transition:
+    transform 140ms ease,
+    opacity 140ms ease;
+}
+
+@media (hover: hover) {
+  nav a:hover,
+  .brand-link:hover {
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 380px) {
+  nav a {
+    padding-inline: 0.6rem;
+  }
+}

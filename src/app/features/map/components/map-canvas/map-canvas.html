@@ -1,0 +1,43 @@
+@if (isReady()) {
+  <google-map
+    height="100%"
+    width="100%"
+    [center]="center()"
+    [zoom]="zoom()"
+    [options]="mapOptions()"
+  />
+
+  @if (hoveredPoint(); as point) {
+    <div
+      class="map-preview-card"
+      [class.houses]="mode() === 'houses'"
+      [class.graffiti]="mode() === 'graffiti'"
+    >
+      @if (getPreviewImage(point); as imageUrl) {
+        <div
+          class="image-wrapper"
+          [class.image-wrapper-house]="mode() === 'houses'"
+          [class.image-wrapper-graffiti]="mode() === 'graffiti'"
+        >
+          <img [src]="imageUrl" [alt]="point.title" loading="lazy" decoding="async" />
+
+          <div class="image-overlay"></div>
+
+          <div class="image-content">
+            <span class="badge">
+              {{ mode() === 'houses' ? 'Maison' : 'Graff' }}
+            </span>
+
+            <h3>{{ point.title }}</h3>
+
+            @if (point.district) {
+              <p>{{ point.district }}</p>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  }
+} @else {
+  <div class="map-loading">Chargement de la carte…</div>
+}

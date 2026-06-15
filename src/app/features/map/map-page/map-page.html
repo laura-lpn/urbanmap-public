@@ -1,0 +1,142 @@
+<div class="grid h-full min-h-0 overflow-hidden lg:grid-cols-[340px_minmax(0,1fr)] lg:gap-4">
+  <!-- Desktop sidebar -->
+  <aside class="hidden min-h-0 flex-col gap-3 overflow-hidden lg:flex lg:h-full">
+    <div class="shrink-0 rounded-xl app-soft-bg p-1">
+      <div class="flex gap-2">
+        <button
+          type="button"
+          class="font-body flex-1 rounded-lg border px-3 py-2 text-sm transition"
+          [ngClass]="explorationMode.isHouses() ? 'app-button-active' : 'app-button-idle'"
+          (click)="setMode('houses')"
+        >
+          Maisons
+        </button>
+
+        <button
+          type="button"
+          class="font-body flex-1 rounded-lg border px-3 py-2 text-sm transition"
+          [ngClass]="explorationMode.isGraffiti() ? 'app-button-active' : 'app-button-idle'"
+          (click)="setMode('graffiti')"
+        >
+          Graffiti
+        </button>
+      </div>
+    </div>
+
+    <section
+      class="surface flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border app-border shadow-sm"
+    >
+      <div class="themed-scrollbar min-h-0 flex-1 overflow-y-auto p-4 pr-2">
+        <app-map-filters
+          [mode]="explorationMode.mode()"
+          [resultsCount]="points().length"
+          [totalCount]="activeData().length"
+          [filterConfig]="filterConfig()"
+          [activeFilters]="activeFilters()"
+          [getOptions]="getFilterOptions.bind(this)"
+          (filterChanged)="setFilter($event.key, $event.value, $event.type)"
+          (filtersReset)="resetFilters()"
+        />
+      </div>
+    </section>
+  </aside>
+
+  <!-- Mobile filters drawer -->
+  @if (mobileFiltersOpen()) {
+    <div
+      class="fixed inset-0 z-30 bg-black/40 backdrop-blur-[2px] animate-in fade-in duration-200 lg:hidden"
+      (click)="closeMobileFilters()"
+    ></div>
+
+    <aside
+      class="surface fixed inset-x-2 bottom-2 z-40 flex max-h-[82dvh] flex-col overflow-hidden rounded-3xl border app-border shadow-2xl animate-in slide-in-from-bottom-4 duration-200 lg:hidden"
+    >
+      <div class="flex items-center justify-between border-b app-border px-4 py-3">
+        <div>
+          <h2
+            class="font-title text-base font-semibold"
+            [ngClass]="explorationMode.isGraffiti() ? 'graffiti-title' : ''"
+          >
+            Filtres
+          </h2>
+
+          <p class="mt-1 text-sm muted">{{ points().length }} résultats</p>
+        </div>
+
+        <button
+          type="button"
+          class="grid h-9 w-9 place-items-center rounded-full border app-border"
+          (click)="closeMobileFilters()"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="themed-scrollbar min-h-0 flex-1 overflow-y-auto p-4 pt-4">
+        <app-map-filters
+          [mode]="explorationMode.mode()"
+          [resultsCount]="points().length"
+          [totalCount]="activeData().length"
+          [filterConfig]="filterConfig()"
+          [activeFilters]="activeFilters()"
+          [getOptions]="getFilterOptions.bind(this)"
+          (filterChanged)="setFilter($event.key, $event.value, $event.type)"
+          (filtersReset)="resetFilters()"
+        />
+      </div>
+    </aside>
+  }
+
+  <!-- Mobile + map wrapper -->
+  <div class="flex min-h-0 flex-col gap-2 lg:contents">
+    <!-- Mobile switch -->
+    <div class="shrink-0 rounded-xl app-soft-bg p-1 lg:hidden">
+      <div class="flex gap-2">
+        <button
+          type="button"
+          class="font-body flex-1 rounded-lg border px-3 py-2 text-sm transition"
+          [ngClass]="explorationMode.isHouses() ? 'app-button-active' : 'app-button-idle'"
+          (click)="setMode('houses')"
+        >
+          Maisons
+        </button>
+
+        <button
+          type="button"
+          class="font-body flex-1 rounded-lg border px-3 py-2 text-sm transition"
+          [ngClass]="explorationMode.isGraffiti() ? 'app-button-active' : 'app-button-idle'"
+          (click)="setMode('graffiti')"
+        >
+          Graffiti
+        </button>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <section
+      class="surface relative min-h-0 flex-1 overflow-hidden rounded-2xl border app-border shadow-sm lg:h-full"
+    >
+      <!-- Mobile filters button -->
+      <button
+        type="button"
+        class="surface absolute left-3 top-3 z-20 flex items-center gap-2 rounded-full border app-border px-3 py-2 text-xs font-medium shadow-xl lg:hidden"
+        (click)="openMobileFilters()"
+      >
+        Filtres
+      </button>
+
+      <app-map-canvas
+        [points]="points()"
+        [mode]="explorationMode.mode()"
+        [selectedPointId]="selectedPointId()"
+        (pointSelected)="handlePointSelection($event)"
+      />
+
+      <app-map-point-detail
+        [point]="selectedPoint()"
+        [mode]="explorationMode.mode()"
+        (closed)="clearSelection()"
+      />
+    </section>
+  </div>
+</div>

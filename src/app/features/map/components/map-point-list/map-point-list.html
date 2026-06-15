@@ -1,0 +1,54 @@
+<div class="space-y-3">
+  @for (point of points(); track point.id) {
+    <button
+      type="button"
+      class="surface relative block w-full overflow-hidden rounded-2xl border p-3 text-left transition hover:shadow-sm"
+      [ngClass]="selectedPointId() === point.id ? 'app-point-card-selected' : 'app-border'"
+      (click)="selectPoint(point)"
+    >
+      @if (selectedPointId() === point.id) {
+        <div
+          class="absolute inset-y-0 left-0 w-1.5"
+          [style.background]="mode() === 'houses' ? '#c15229' : '#8332f7'"
+        ></div>
+      }
+
+      <div class="flex items-start gap-3 pl-1">
+        <div
+          class="mt-1 h-3 w-3 rounded-full"
+          [style.background]="
+            selectedPointId() === point.id
+              ? (mode() === 'houses' ? '#c15229' : '#8332f7')
+              : (mode() === 'houses' ? '#f3c096' : '#43b27f')
+          "
+        ></div>
+
+        <div class="min-w-0">
+          <div
+            class="font-semibold"
+            [ngClass]="
+              mode() === 'graffiti'
+                ? 'font-title graffiti-title text-sm'
+                : 'font-title text-sm'
+            "
+            [style.color]="selectedPointId() === point.id ? 'var(--app-accent)' : ''"
+          >
+            {{ point.title }}
+          </div>
+
+          @if (point.subtitle) {
+            <div class="font-body mt-1 text-sm text-zinc-700">
+              {{ point.subtitle }}
+            </div>
+          }
+
+          @if (point.district) {
+            <div class="font-body mt-2 text-xs muted">
+              {{ point.district }}
+            </div>
+          }
+        </div>
+      </div>
+    </button>
+  }
+</div>

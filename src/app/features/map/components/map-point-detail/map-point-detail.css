@@ -1,0 +1,106 @@
+:host {
+  display: contents;
+}
+
+.surface {
+  backdrop-filter: blur(18px);
+  contain: layout paint;
+}
+
+.graffiti-title {
+  letter-spacing: 0.02em;
+}
+
+.detail-hero {
+  position: relative;
+  overflow: hidden;
+  background: white;
+}
+
+.detail-hero-house {
+  height: 16rem;
+}
+
+.detail-hero-house img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-hero-graffiti {
+  min-height: 16rem;
+  max-height: 24rem;
+  display: grid;
+  place-items: center;
+  background: #f6fbf8;
+}
+
+.detail-hero-graffiti img {
+  max-width: 100%;
+  max-height: 24rem;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.detail-badge {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 0.38rem 0.7rem;
+
+  border-radius: 999px;
+
+  font-size: 0.76rem;
+  font-weight: 600;
+
+  border: 1px solid transparent;
+}
+
+.detail-badge-house {
+  background: rgba(193, 82, 41, 0.1);
+  color: #9a4d2e;
+  border-color: rgba(193, 82, 41, 0.14);
+}
+
+.detail-badge-graffiti {
+  background: rgba(67, 178, 127, 0.12);
+  color: #18704b;
+  border-color: rgba(67, 178, 127, 0.18);
+}
+
+@media (max-width: 768px) {
+  .detail-hero-house {
+    height: 10rem;
+  }
+
+  .detail-hero-graffiti {
+    min-height: 10rem;
+    max-height: 12rem;
+  }
+
+  .detail-hero-graffiti img {
+    max-height: 12rem;
+  }
+
+  .detail-badge {
+    padding: 0.3rem 0.55rem;
+    font-size: 0.7rem;
+  }
+}
+
+.surface .rounded-2xl.bg-white\/70 {
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+@media (hover: hover) {
+  .surface .rounded-2xl.bg-white\/70:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+      0 8px 18px rgba(0, 0, 0, 0.06),
+      0 2px 6px rgba(0, 0, 0, 0.04);
+  }
+}

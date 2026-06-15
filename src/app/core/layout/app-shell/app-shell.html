@@ -1,0 +1,13 @@
+<div
+  class="min-h-screen"
+  [ngClass]="{
+    'mode-houses app-bg app-text': explorationMode.isHouses(),
+    'mode-graffiti app-bg app-text': explorationMode.isGraffiti(),
+  }"
+>
+  <app-app-header />
+
+  <main class="mx-auto h-[calc(100dvh-65px)] max-w-350 overflow-hidden px-3 py-3 font-body sm:px-4 sm:py-4">
+    <ng-content />
+  </main>
+</div>

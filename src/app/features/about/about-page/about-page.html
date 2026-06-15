@@ -1,0 +1,100 @@
+<section class="about-page themed-scrollbar">
+  <div class="hero surface border app-border">
+    <h1>
+      Explorer Toulouse à travers ses architectures et ses traces urbaines
+    </h1>
+
+    <p class="intro">
+      Une cartographie interactive autour de deux corpus toulousains :
+      la maison toulousaine et le graffiti urbain. L’application propose
+      une lecture sensible de la ville à travers ses formes bâties, ses
+      transformations et ses inscriptions dans l’espace public.
+    </p>
+
+    <div class="actions">
+      <a routerLink="/" class="app-button-active action-link">
+        Explorer la carte
+      </a>
+    </div>
+  </div>
+
+  <div class="shrink-0 rounded-xl app-soft-bg p-1 w-4/5 lg:w-3/5 mx-auto mt-5">
+    <div class="flex gap-2">
+      <button
+        type="button"
+        class="font-body flex-1 rounded-lg border px-3 py-2 text-sm md:text-md lg:text-lg transition"
+        [ngClass]="explorationMode.isHouses() ? 'app-button-active' : 'app-button-idle'"
+        (click)="setMode('houses')"
+      >
+        Maisons
+      </button>
+
+      <button
+        type="button"
+        class="font-body flex-1 rounded-lg border px-3 py-2 text-sm md:text-md lg:text-lg transition"
+        [ngClass]="explorationMode.isGraffiti() ? 'app-button-active' : 'app-button-idle'"
+        (click)="setMode('graffiti')"
+      >
+        Graffiti
+      </button>
+    </div>
+  </div>
+
+  <article
+    class="content-card surface border app-border"
+    [class.graffiti]="explorationMode.isGraffiti()"
+  >
+    <div>
+      <p class="eyebrow">{{ content().label }}</p>
+
+      <h2 [ngClass]="explorationMode.isGraffiti() ? 'graffiti-title' : ''">
+        {{ content().title }}
+      </h2>
+
+      <p class="subtitle">
+        {{ content().subtitle }}
+      </p>
+    </div>
+
+    <div class="text-grid">
+      @for (paragraph of content().text; track paragraph) {
+        <p>{{ paragraph }}</p>
+      }
+    </div>
+
+    <div class="stats-grid">
+      @for (stat of content().stats; track stat) {
+        <div class="stat app-soft-bg">
+          {{ stat }}
+        </div>
+      }
+    </div>
+
+    <div class="footer-actions">
+      <a routerLink="/" class="app-button-active action-link">
+        Explorer ce corpus
+      </a>
+
+      <a [href]="content().pdf" download class="app-button-idle action-link">
+        Lire le mémoire complet
+      </a>
+    </div>
+  </article>
+
+  <section class="role-card app-soft-bg">
+    <h2 class="pb-2">De la recherche au support interactif</h2>
+
+    <p>
+      Cette interface prolonge deux mémoires consacrés à Toulouse sous une forme
+      numérique et cartographique. Elle permet de rendre les corpus plus
+      accessibles, plus visuels et plus explorables, sans remplacer la lecture
+      complète des mémoires.
+    </p>
+
+    <p>
+      J’ai accompagné Audrey Castillo dans la mise en page de ces travaux, puis
+      j’ai conçu UrbanMap comme une archive interactive permettant d’illustrer
+      leurs contenus, leurs observations et leurs données de terrain.
+    </p>
+  </section>
+</section>

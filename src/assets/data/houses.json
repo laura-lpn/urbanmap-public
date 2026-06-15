@@ -1,0 +1,5958 @@
+[
+  {
+    "id": "house-001",
+    "kind": "house",
+    "map": {
+      "title": "106 Avenue Camille Pujol, 31500 Toulouse",
+      "lat": 43.6004988,
+      "lng": 1.4667967,
+      "district": "Bonhoure",
+      "image": "house-001.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "106 Avenue Camille Pujol, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Mitoyenne à droite / angle place",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Corniche & frise",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Local commercial RDC"
+    }
+  },
+  {
+    "id": "house-002",
+    "kind": "house",
+    "map": {
+      "title": "7 Rue Alexandre Falguière, 31000 Toulouse",
+      "lat": 43.6121364,
+      "lng": 1.4457798,
+      "district": "Matabiau",
+      "image": "house-002.webp"
+    },
+    "filters": {
+      "district": "Matabiau",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "7 Rue Alexandre Falguière, 31000 Toulouse",
+      "district": "Matabiau",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois peint",
+      "facade_material": "Brique (motif en brique pour séparé les niveaux)",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Corniche & frise & décoration en faîence vernisée",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-003",
+    "kind": "house",
+    "map": {
+      "title": "9 Rue Robert Borios, 31000 Toulouse",
+      "lat": 43.6131275,
+      "lng": 1.4449487,
+      "district": "Les chalets",
+      "image": "house-003.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "9 Rue Robert Borios, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Angle",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique (pas présente sur l'entièreté des fenêtres)",
+      "volets_type": "Acier",
+      "decorations": "Antéfixe & corniche & frise",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-004",
+    "kind": "house",
+    "map": {
+      "title": "37 Rue des Roziers, 31000 Toulouse",
+      "lat": 43.6133748,
+      "lng": 1.4449263,
+      "district": "Les chalets",
+      "image": "house-004.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "R+1 + comble",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "37 Rue des Roziers, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1 + comble",
+      "travees": "3",
+      "porte_position": "Alu",
+      "facade_material": "Crépis & brique entre fenêtres étage",
+      "substructure_material": "Non",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Corniche & frise & décoration fenêtre en fer au RDC",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Chien-assis"
+    }
+  },
+  {
+    "id": "house-005",
+    "kind": "house",
+    "map": {
+      "title": "45 Rue des Roziers, 31000 Toulouse",
+      "lat": 43.61360000000001,
+      "lng": 1.4452102,
+      "district": "Les chalets",
+      "image": "house-005.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "45 Rue des Roziers, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne (avec jardin à droite)",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-006",
+    "kind": "house",
+    "map": {
+      "title": "44 Rue des Roziers, 31000 Toulouse",
+      "lat": 43.6135269,
+      "lng": 1.4453942,
+      "district": "Les chalets",
+      "image": "house-006.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Ovale",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "44 Rue des Roziers, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Ovale",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-007",
+    "kind": "house",
+    "map": {
+      "title": "7 Rue de Châteaudun, 31000 Toulouse",
+      "lat": 43.6142105,
+      "lng": 1.4454103,
+      "district": "Les chalets",
+      "image": "house-007.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "7 Rue de Châteaudun, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-008",
+    "kind": "house",
+    "map": {
+      "title": "34 Rue du Printemps, 31000 Toulouse",
+      "lat": 43.6142158,
+      "lng": 1.4446742,
+      "district": "Les chalets",
+      "image": "house-008.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "R+1",
+      "travees": "6",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "34 Rue du Printemps, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "6",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & Antéfixe & Chapiteau &  Oculi",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Redécoupé en appartement\nRésidence"
+    }
+  },
+  {
+    "id": "house-009",
+    "kind": "house",
+    "map": {
+      "title": "50 Rue du Printemps, 31000 Toulouse",
+      "lat": 43.6147058,
+      "lng": 1.4435909,
+      "district": "Les chalets",
+      "image": "house-009.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "50 Rue du Printemps, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Alu",
+      "facade_material": "Brique recouvert en partie de crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Façade abimée"
+    }
+  },
+  {
+    "id": "house-010",
+    "kind": "house",
+    "map": {
+      "title": "52 Rue du Printemps, 31000 Toulouse",
+      "lat": 43.6147453,
+      "lng": 1.4434879,
+      "district": "Les chalets",
+      "image": "house-010.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "R+2",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "52 Rue du Printemps, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+2",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Béton peint (effet brique)",
+      "substructure_material": "Béton",
+      "encadrement_material": "Béton peint (effet brique)",
+      "volets_type": "Métal RDC et R+2 / Bois R+1",
+      "decorations": "Frise & Corniche & décoration fenêtre en fer R+1",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Brique & Bois",
+      "notes": "Incohérence entre matériaux, couleurs (existant et extension)"
+    }
+  },
+  {
+    "id": "house-011",
+    "kind": "house",
+    "map": {
+      "title": "20 Rue Dominique Ingres, 31000 Toulouse",
+      "lat": 43.6140505,
+      "lng": 1.442578,
+      "district": "Les chalets",
+      "image": "house-011.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "FAUX",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "20 Rue Dominique Ingres, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "Poteaux\n2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-012",
+    "kind": "house",
+    "map": {
+      "title": "7 Rue Dominique Ingres, 31000 Toulouse",
+      "lat": 43.6138579,
+      "lng": 1.4418104,
+      "district": "Les chalets",
+      "image": "house-012.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "7 Rue Dominique Ingres, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Ancienne fenêtre transformé en garage\nAncien encorbeillement en brique au-dessus des fenêtres"
+    }
+  },
+  {
+    "id": "house-013",
+    "kind": "house",
+    "map": {
+      "title": "6 Rue Dominique Ingres, 31000 Toulouse",
+      "lat": 43.6136399,
+      "lng": 1.4419068,
+      "district": "Les chalets",
+      "image": "house-013.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "6 Rue Dominique Ingres, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-014",
+    "kind": "house",
+    "map": {
+      "title": "4 Rue Dominique Ingres, 31000 Toulouse",
+      "lat": 43.613619,
+      "lng": 1.441822,
+      "district": "Les chalets",
+      "image": "house-014.webp"
+    },
+    "filters": {
+      "district": "Les chalets",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "4 Rue Dominique Ingres, 31000 Toulouse",
+      "district": "Les chalets",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche & décoration fenêtre en fer R+1",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-015",
+    "kind": "house",
+    "map": {
+      "title": "2 Rue Saint-Paul, 31500 Toulouse",
+      "lat": 43.6056964,
+      "lng": 1.4579115,
+      "district": "Jolimont",
+      "image": "house-015.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "2 Rue Saint-Paul, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Trace ancienne grande fenêtre RDC\nDouble rangée fenêtre dans la profondeur R+1"
+    }
+  },
+  {
+    "id": "house-016",
+    "kind": "house",
+    "map": {
+      "title": "9 Avenue de la Gloire, 31500 Toulouse",
+      "lat": 43.6055187,
+      "lng": 1.4583071,
+      "district": "Jolimont",
+      "image": "house-016.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "9 Avenue de la Gloire, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique recouvert en partie de crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Local commercial RDC"
+    }
+  },
+  {
+    "id": "house-017",
+    "kind": "house",
+    "map": {
+      "title": "9 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6053514,
+      "lng": 1.4594631,
+      "district": "Moscou",
+      "image": "house-017.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "9 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Retrait par rapport à la rue / chicane"
+    }
+  },
+  {
+    "id": "house-018",
+    "kind": "house",
+    "map": {
+      "title": "12 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6051896,
+      "lng": 1.4593354,
+      "district": "Moscou",
+      "image": "house-018.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "12 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Brique peinte",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique peinte",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-019",
+    "kind": "house",
+    "map": {
+      "title": "14 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6051455,
+      "lng": 1.4593969,
+      "district": "Moscou",
+      "image": "house-019.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "14 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-020",
+    "kind": "house",
+    "map": {
+      "title": "16 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6051322,
+      "lng": 1.4595096,
+      "district": "Moscou",
+      "image": "house-020.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "16 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant R+1 / Métal RDC",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Recul de la porte"
+    }
+  },
+  {
+    "id": "house-021",
+    "kind": "house",
+    "map": {
+      "title": "9 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6053514,
+      "lng": 1.4594631,
+      "district": "Moscou",
+      "image": "house-021.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "9 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis et brique entre les fenêtres",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Retrait par rapport à la rue / chicane\nTrace d'ancienne grande fenêtre"
+    }
+  },
+  {
+    "id": "house-022",
+    "kind": "house",
+    "map": {
+      "title": "11 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6052603,
+      "lng": 1.4596298,
+      "district": "Moscou",
+      "image": "house-022.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+2",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "11 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+2",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique R+1",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "Nouvelles ouvertures, encadrement brique de parement (pas ancien)"
+    }
+  },
+  {
+    "id": "house-023",
+    "kind": "house",
+    "map": {
+      "title": "13 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6052412,
+      "lng": 1.4596825,
+      "district": "Moscou",
+      "image": "house-023.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "13 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-024",
+    "kind": "house",
+    "map": {
+      "title": "15 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6051141,
+      "lng": 1.4599914,
+      "district": "Moscou",
+      "image": "house-024.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "15 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique (crépis)",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-025",
+    "kind": "house",
+    "map": {
+      "title": "17 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6051605,
+      "lng": 1.4601208,
+      "district": "Moscou",
+      "image": "house-025.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "17 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder\nEncorbellement porte"
+    }
+  },
+  {
+    "id": "house-026",
+    "kind": "house",
+    "map": {
+      "title": "26 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6049817,
+      "lng": 1.459851,
+      "district": "Moscou",
+      "image": "house-026.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "26 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-027",
+    "kind": "house",
+    "map": {
+      "title": "34 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6048578,
+      "lng": 1.4602618,
+      "district": "Moscou",
+      "image": "house-027.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Fleur",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "34 Rue de la Providence, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "NON",
+      "volets_type": "Roulant",
+      "decorations": "Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Fleur",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Plus aucune trace de la maison typique à part les oculi"
+    }
+  },
+  {
+    "id": "house-028",
+    "kind": "house",
+    "map": {
+      "title": "21 Rue Saint-Luc, 31400 Toulouse",
+      "lat": 43.588672,
+      "lng": 1.4530385,
+      "district": "Le Busca",
+      "image": "house-028.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "21 Rue Saint-Luc, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Acier",
+      "facade_material": "Crépis et brique",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois RDC / Roulant R+1",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "Trace ancienne ouverture recouvert de brique"
+    }
+  },
+  {
+    "id": "house-029",
+    "kind": "house",
+    "map": {
+      "title": "48 Rue Léo Lagrange, 31400 Toulouse",
+      "lat": 43.5877001,
+      "lng": 1.4525124,
+      "district": "Le Busca",
+      "image": "house-029.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "48 Rue Léo Lagrange, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Angle",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-030",
+    "kind": "house",
+    "map": {
+      "title": "38 Rue Léo-Lagrange, 31400 Toulouse",
+      "lat": 43.5874528,
+      "lng": 1.45285,
+      "district": "Le Busca",
+      "image": "house-030.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+2",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "38 Rue Léo-Lagrange, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+2",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois RDC / Roulant R+1",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-031",
+    "kind": "house",
+    "map": {
+      "title": "24 Rue Léo-Lagrange, 31400 Toulouse",
+      "lat": 43.5866945,
+      "lng": 1.4536342,
+      "district": "Le Busca",
+      "image": "house-031.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+3",
+      "travees": "3",
+      "oculi": "FAUX",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "24 Rue Léo-Lagrange, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+3",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique & galet RDC / Crépis R+1 et R+2",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Corniche & Antéfixe",
+      "oculi": "FAUX",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "2 niveaux en sur-élévation"
+    }
+  },
+  {
+    "id": "house-032",
+    "kind": "house",
+    "map": {
+      "title": "22 Rue Léo-Lagrange, 31400 Toulouse",
+      "lat": 43.5866337,
+      "lng": 1.4536691,
+      "district": "Le Busca",
+      "image": "house-032.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "22 Rue Léo-Lagrange, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne à gauche",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "INCONNU",
+      "facade_material": "Brique & galet",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Entrée sur le côté droit de la maison"
+    }
+  },
+  {
+    "id": "house-033",
+    "kind": "house",
+    "map": {
+      "title": "4 Rue Louis-Marc Demouilles, 31400 Toulouse",
+      "lat": 43.5863831,
+      "lng": 1.454076,
+      "district": "Le Busca",
+      "image": "house-033.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Fleur",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "4 Rue Louis-Marc Demouilles, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Fleur",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-034",
+    "kind": "house",
+    "map": {
+      "title": "19 Rue Louis-Marc Demouilles, 31400 Toulouse",
+      "lat": 43.5873917,
+      "lng": 1.4545752,
+      "district": "Le Busca",
+      "image": "house-034.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "19 Rue Louis-Marc Demouilles, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal RDC et Roulant R+1",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Garage sous-sol\n1 marche pour accéder\nAncienne fenêtre double transformé en 2 simple"
+    }
+  },
+  {
+    "id": "house-035",
+    "kind": "house",
+    "map": {
+      "title": "21 Rue Louis-Marc Demouilles, 31400 Toulouse",
+      "lat": 43.5874721,
+      "lng": 1.4546511,
+      "district": "Le Busca",
+      "image": "house-035.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "21 Rue Louis-Marc Demouilles, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique 2 couleurs",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise en faîence & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder\nDécoration sous-fenêtre"
+    }
+  },
+  {
+    "id": "house-036",
+    "kind": "house",
+    "map": {
+      "title": "23 Rue Sainte-Philomène, 31400 Toulouse",
+      "lat": 43.5888079,
+      "lng": 1.4539969,
+      "district": "Le Busca",
+      "image": "house-036.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "23 Rue Sainte-Philomène, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique RDC",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "2 marches pour accéder\nPoteaux sur-élévation"
+    }
+  },
+  {
+    "id": "house-037",
+    "kind": "house",
+    "map": {
+      "title": "19 Rue Sainte-Philomène, 31400 Toulouse",
+      "lat": 43.5888876,
+      "lng": 1.4538056,
+      "district": "Le Busca",
+      "image": "house-037.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "19 Rue Sainte-Philomène, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-038",
+    "kind": "house",
+    "map": {
+      "title": "19 Rue d'Auriol, 31400 Toulouse",
+      "lat": 43.58902399999999,
+      "lng": 1.4523418,
+      "district": "Le Busca",
+      "image": "house-038.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "19 Rue d'Auriol, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Porte en encorbellement"
+    }
+  },
+  {
+    "id": "house-039",
+    "kind": "house",
+    "map": {
+      "title": "9 Rue d'Auriol, 31400 Toulouse",
+      "lat": 43.5886915,
+      "lng": 1.4521288,
+      "district": "Le Busca",
+      "image": "house-039.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "9 Rue d'Auriol, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-040",
+    "kind": "house",
+    "map": {
+      "title": "12 Rue d'Auriol, 31400 Toulouse",
+      "lat": 43.5887457,
+      "lng": 1.4524426,
+      "district": "Le Busca",
+      "image": "house-040.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "12 Rue d'Auriol, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Marches pour accéder\nTrace ancienne ouverture plus grande"
+    }
+  },
+  {
+    "id": "house-041",
+    "kind": "house",
+    "map": {
+      "title": "14 Rue d'Auriol, 31400 Toulouse",
+      "lat": 43.5888096,
+      "lng": 1.452493,
+      "district": "Le Busca",
+      "image": "house-041.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "14 Rue d'Auriol, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-042",
+    "kind": "house",
+    "map": {
+      "title": "21 Rue d'Auriol, 31400 Toulouse",
+      "lat": 43.589116,
+      "lng": 1.452396,
+      "district": "Le Busca",
+      "image": "house-042.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "21 Rue d'Auriol, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-043",
+    "kind": "house",
+    "map": {
+      "title": "33 Rue d'Auriol, 31400 Toulouse",
+      "lat": 43.5897802,
+      "lng": 1.452854,
+      "district": "Le Busca",
+      "image": "house-043.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "33 Rue d'Auriol, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Frise de brique et galet"
+    }
+  },
+  {
+    "id": "house-044",
+    "kind": "house",
+    "map": {
+      "title": "41 Rue d'Auriol, 31400 Toulouse",
+      "lat": 43.59003999999999,
+      "lng": 1.4530212,
+      "district": "Le Busca",
+      "image": "house-044.webp"
+    },
+    "filters": {
+      "district": "Le Busca",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "FAUX",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "41 Rue d'Auriol, 31400 Toulouse",
+      "district": "Le Busca",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Corniche & Antéfixe & décoration en fer au RDC",
+      "oculi": "FAUX",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "PVC",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-045",
+    "kind": "house",
+    "map": {
+      "title": "75 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6032134,
+      "lng": 1.4642419,
+      "district": "Bonhoure",
+      "image": "house-045.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "75 Rue de la Providence, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant RDC et métal en R+1",
+      "decorations": "Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Brique",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-046",
+    "kind": "house",
+    "map": {
+      "title": "79 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6030771,
+      "lng": 1.4646013,
+      "district": "Bonhoure",
+      "image": "house-046.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "79 Rue de la Providence, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "Sur-élévation que 2 ouvertures ne respectent pas le rythme \n1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-047",
+    "kind": "house",
+    "map": {
+      "title": "83 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6028854,
+      "lng": 1.4648224,
+      "district": "Bonhoure",
+      "image": "house-047.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "83 Rue de la Providence, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Mitoyenne sur l'arrière de la maison",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Trace d'ancienne grande fenêtre à la place du garage"
+    }
+  },
+  {
+    "id": "house-048",
+    "kind": "house",
+    "map": {
+      "title": "103 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6021917,
+      "lng": 1.4656425,
+      "district": "Bonhoure",
+      "image": "house-048.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "103 Rue de la Providence, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-049",
+    "kind": "house",
+    "map": {
+      "title": "105 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6021256,
+      "lng": 1.4656562,
+      "district": "Bonhoure",
+      "image": "house-049.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "105 Rue de la Providence, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-050",
+    "kind": "house",
+    "map": {
+      "title": "109 Rue de la Providence, 31500 Toulouse",
+      "lat": 43.6020151,
+      "lng": 1.4658348,
+      "district": "Bonhoure",
+      "image": "house-050.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "109 Rue de la Providence, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Mitoyene",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Fusion avec la maison de derrière donnant sur la rue de derrière"
+    }
+  },
+  {
+    "id": "house-051",
+    "kind": "house",
+    "map": {
+      "title": "20 Rue Jonquières, 31500 Toulouse",
+      "lat": 43.6032961,
+      "lng": 1.4617214,
+      "district": "Moscou",
+      "image": "house-051.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "20 Rue Jonquières, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Béton sculpté",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "En recul avec cour devant et portail \nMarches pour accéder"
+    }
+  },
+  {
+    "id": "house-052",
+    "kind": "house",
+    "map": {
+      "title": "14 Rue Jonquières, 31500 Toulouse",
+      "lat": 43.6034096,
+      "lng": 1.4612521,
+      "district": "Moscou",
+      "image": "house-052.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "14 Rue Jonquières, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Angle",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-053",
+    "kind": "house",
+    "map": {
+      "title": "22 Rue des Lilas, 31500 Toulouse",
+      "lat": 43.604135,
+      "lng": 1.4600961,
+      "district": "Moscou",
+      "image": "house-053.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "22 Rue des Lilas, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-054",
+    "kind": "house",
+    "map": {
+      "title": "16 Rue des Lilas, 31500 Toulouse",
+      "lat": 43.6037512,
+      "lng": 1.4600611,
+      "district": "Moscou",
+      "image": "house-054.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Octogone",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "16 Rue des Lilas, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Octogone",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-055",
+    "kind": "house",
+    "map": {
+      "title": "14 Rue des Lilas, 31500 Toulouse",
+      "lat": 43.6036835,
+      "lng": 1.4600742,
+      "district": "Moscou",
+      "image": "house-055.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Octogone",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "14 Rue des Lilas, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Octogone",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-056",
+    "kind": "house",
+    "map": {
+      "title": "6 Rue Mirabeau, 31500 Toulouse",
+      "lat": 43.601945,
+      "lng": 1.4600409,
+      "district": "Moscou",
+      "image": "house-056.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "6 Rue Mirabeau, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & Décoration en faîence vernicée",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Assymétrique"
+    }
+  },
+  {
+    "id": "house-057",
+    "kind": "house",
+    "map": {
+      "title": "4 Rue Mirabeau, 31500 Toulouse",
+      "lat": 43.601748,
+      "lng": 1.459925,
+      "district": "Moscou",
+      "image": "house-057.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "4 Rue Mirabeau, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Bois",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-058",
+    "kind": "house",
+    "map": {
+      "title": "27 Rue Denis Papin, 31500 Toulouse",
+      "lat": 43.6024517,
+      "lng": 1.4587076,
+      "district": "Moscou",
+      "image": "house-058.webp"
+    },
+    "filters": {
+      "district": "Moscou",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "27 Rue Denis Papin, 31500 Toulouse",
+      "district": "Moscou",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Béton (aspect pierre)",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & élément décoratif en béton entre les fenêtres & décoration en fer aux fenêtres",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-059",
+    "kind": "house",
+    "map": {
+      "title": "4 Rue des Fontaines, 31300 Toulouse",
+      "lat": 43.5993874,
+      "lng": 1.4282095,
+      "district": "Patte d'Oie",
+      "image": "house-059.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "4 Rue des Fontaines, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche & Fronton porte",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Garage à remplacer les fenêtres du RDC \nFerronnerie garde-corps fenêtre R+1"
+    }
+  },
+  {
+    "id": "house-060",
+    "kind": "house",
+    "map": {
+      "title": "5 Rue des Fontaines, 31300 Toulouse",
+      "lat": 43.5992883,
+      "lng": 1.4278998,
+      "district": "Patte d'Oie",
+      "image": "house-060.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "R+2",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "5 Rue des Fontaines, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+2",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal & roulant R+2",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": "Garage à remplacer les fenêtres du RDC"
+    }
+  },
+  {
+    "id": "house-061",
+    "kind": "house",
+    "map": {
+      "title": "12 Rue des Fontaines, 31300 Toulouse",
+      "lat": 43.5995411,
+      "lng": 1.4278189,
+      "district": "Patte d'Oie",
+      "image": "house-061.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "12 Rue des Fontaines, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Acier",
+      "facade_material": "Brique",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-062",
+    "kind": "house",
+    "map": {
+      "title": "22 Rue des Fontaines, 31300 Toulouse",
+      "lat": 43.5997304,
+      "lng": 1.4273535,
+      "district": "Patte d'Oie",
+      "image": "house-062.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "22 Rue des Fontaines, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-063",
+    "kind": "house",
+    "map": {
+      "title": "20 Rue Gamelsy, 31300 Toulouse",
+      "lat": 43.5994192,
+      "lng": 1.4269475,
+      "district": "Patte d'Oie",
+      "image": "house-063.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "20 Rue Gamelsy, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-064",
+    "kind": "house",
+    "map": {
+      "title": "18 Rue Gamelsy, 31300 Toulouse",
+      "lat": 43.5993505,
+      "lng": 1.426993,
+      "district": "Patte d'Oie",
+      "image": "house-064.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "18 Rue Gamelsy, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": "Sur-élévation en retrait"
+    }
+  },
+  {
+    "id": "house-065",
+    "kind": "house",
+    "map": {
+      "title": "25 Rue des Fontaines, 31300 Toulouse",
+      "lat": 43.5998552,
+      "lng": 1.4265045,
+      "district": "Patte d'Oie",
+      "image": "house-065.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "R+1",
+      "travees": "8",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "25 Rue des Fontaines, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "8",
+      "porte_position": "Portail",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Résidence"
+    }
+  },
+  {
+    "id": "house-066",
+    "kind": "house",
+    "map": {
+      "title": "64 Rue des Fontaines, 31300 Toulouse",
+      "lat": 43.6005996,
+      "lng": 1.424466,
+      "district": "Patte d'Oie",
+      "image": "house-066.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "64 Rue des Fontaines, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-067",
+    "kind": "house",
+    "map": {
+      "title": "75 Rue des Fontaines, 31300 Toulouse",
+      "lat": 43.6004307,
+      "lng": 1.4220977,
+      "district": "Patte d'Oie",
+      "image": "house-067.webp"
+    },
+    "filters": {
+      "district": "Patte d'Oie",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "75 Rue des Fontaines, 31300 Toulouse",
+      "district": "Patte d'Oie",
+      "mitoyennete": "Mitoyenne à droite",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-068",
+    "kind": "house",
+    "map": {
+      "title": "23 Chemin de Basso Cambo, 31100 Toulouse",
+      "lat": 43.5548127,
+      "lng": 1.3769182,
+      "district": "St Simon",
+      "image": "house-068.webp"
+    },
+    "filters": {
+      "district": "St Simon",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "23 Chemin de Basso Cambo, 31100 Toulouse",
+      "district": "St Simon",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Entrée sur le côté gauche de la maison\nOrientation façade principale pas côté rue"
+    }
+  },
+  {
+    "id": "house-069",
+    "kind": "house",
+    "map": {
+      "title": "33 Chemin de Basso Cambo, 31100 Toulouse",
+      "lat": 43.5557895,
+      "lng": 1.3781207,
+      "district": "St Simon",
+      "image": "house-069.webp"
+    },
+    "filters": {
+      "district": "St Simon",
+      "levels": "RDC",
+      "travees": "6",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "33 Chemin de Basso Cambo, 31100 Toulouse",
+      "district": "St Simon",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "RDC",
+      "travees": "6",
+      "porte_position": "Bois",
+      "facade_material": "Crépis & Brique et galet",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Grande maison, 2 portes, façade principale pas côté rue"
+    }
+  },
+  {
+    "id": "house-070",
+    "kind": "house",
+    "map": {
+      "title": "44 Chemin de Basso Cambo, 31100 Toulouse",
+      "lat": 43.5557942,
+      "lng": 1.3785534,
+      "district": "St Simon",
+      "image": "house-070.webp"
+    },
+    "filters": {
+      "district": "St Simon",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "44 Chemin de Basso Cambo, 31100 Toulouse",
+      "district": "St Simon",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique & Galet",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois & Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Grande maison, entrée sur le côté droit de la maison\nOrientation façade principale pas côté rue"
+    }
+  },
+  {
+    "id": "house-071",
+    "kind": "house",
+    "map": {
+      "title": "39 Chemin de Basso Cambo, 31100 Toulouse",
+      "lat": 43.5561486,
+      "lng": 1.3786674,
+      "district": "St Simon",
+      "image": "house-071.webp"
+    },
+    "filters": {
+      "district": "St Simon",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "39 Chemin de Basso Cambo, 31100 Toulouse",
+      "district": "St Simon",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois & Roulant R+1",
+      "decorations": "Frise & Corniche & garde-corps bois R+1",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Grande maison, entrée sur le côté droit de la maison\nOrientation façade principale pas côté rue"
+    }
+  },
+  {
+    "id": "house-072",
+    "kind": "house",
+    "map": {
+      "title": "39 Route de Saint-Simon, 31100 Toulouse",
+      "lat": 43.5624008,
+      "lng": 1.3711247,
+      "district": "Règuelongue",
+      "image": "house-072.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "39 Route de Saint-Simon, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Entrée double porte\n1 marche pour accéder\n1878\nVilla Mortefontaine"
+    }
+  },
+  {
+    "id": "house-073",
+    "kind": "house",
+    "map": {
+      "title": "108 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.5616388,
+      "lng": 1.3731051,
+      "district": "Règuelongue",
+      "image": "house-073.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC + comble",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "108 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "RDC + comble",
+      "travees": "4",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Bardage PVC",
+      "notes": "Grande maison, entrée sur le côté gauche de la maison\nOrientation façade principale pas côté rue\nSur-élévation n'est pas totale, juste pour 2 fenêtres"
+    }
+  },
+  {
+    "id": "house-074",
+    "kind": "house",
+    "map": {
+      "title": "95 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.5608946,
+      "lng": 1.3741561,
+      "district": "Règuelongue",
+      "image": "house-074.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "95 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Un oculi transformé en fenêtre\nPorte d'entrée aussi porte de garage"
+    }
+  },
+  {
+    "id": "house-075",
+    "kind": "house",
+    "map": {
+      "title": "93 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.5608157,
+      "lng": 1.3741468,
+      "district": "Règuelongue",
+      "image": "house-075.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "93 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique & Galet",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche & Antéfixe & Auvent porte",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Retrait par rapport à la rue, jardin à l'avant (sert de stationnement)\nDouble escalier pour accéder à la porte d'entrée"
+    }
+  },
+  {
+    "id": "house-076",
+    "kind": "house",
+    "map": {
+      "title": "84 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.5608101,
+      "lng": 1.3747486,
+      "district": "Règuelongue",
+      "image": "house-076.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "84 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Mitoyenne à droite",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Oculi comblé\nGrande maison, entrée sur le côté gauche de la maison\nOrientation façade principale pas côté rue"
+    }
+  },
+  {
+    "id": "house-077",
+    "kind": "house",
+    "map": {
+      "title": "74 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.5602969,
+      "lng": 1.3755292,
+      "district": "Règuelongue",
+      "image": "house-077.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "6",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "74 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "6",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Garage ancienne entrée de grange"
+    }
+  },
+  {
+    "id": "house-078",
+    "kind": "house",
+    "map": {
+      "title": "66 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.560018,
+      "lng": 1.3759578,
+      "district": "Règuelongue",
+      "image": "house-078.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "66 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis, à certains endroit brique apparente",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-079",
+    "kind": "house",
+    "map": {
+      "title": "64 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.5599623,
+      "lng": 1.3760933,
+      "district": "Règuelongue",
+      "image": "house-079.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "6",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "64 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "6",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis, à certains endroit brique apparente",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-080",
+    "kind": "house",
+    "map": {
+      "title": "73 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.55987640000001,
+      "lng": 1.3758022,
+      "district": "Règuelongue",
+      "image": "house-080.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "7",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "73 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Angle",
+      "levels": "RDC",
+      "travees": "7",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique & Galet",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-081",
+    "kind": "house",
+    "map": {
+      "title": "71 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.5597678,
+      "lng": 1.3760213,
+      "district": "Règuelongue",
+      "image": "house-081.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "71 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Angle",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-082",
+    "kind": "house",
+    "map": {
+      "title": "60 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.55970689999999,
+      "lng": 1.3765345,
+      "district": "Règuelongue",
+      "image": "house-082.webp"
+    },
+    "filters": {
+      "district": "Règuelongue",
+      "levels": "RDC",
+      "travees": "8",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "60 Rue Règuelongue, 31100 Toulouse",
+      "district": "Règuelongue",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "8",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois & Roulant",
+      "decorations": "Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-083",
+    "kind": "house",
+    "map": {
+      "title": "29 Rue Règuelongue, 31100 Toulouse",
+      "lat": 43.5585556,
+      "lng": 1.3781456,
+      "district": "St Simon",
+      "image": "house-083.webp"
+    },
+    "filters": {
+      "district": "St Simon",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "29 Rue Règuelongue, 31100 Toulouse",
+      "district": "St Simon",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-084",
+    "kind": "house",
+    "map": {
+      "title": "27 Rue Antoine Courthieu, 31500 Toulouse",
+      "lat": 43.6053596,
+      "lng": 1.4705807,
+      "district": "Guilhemery",
+      "image": "house-084.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "R+1",
+      "travees": "2",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "27 Rue Antoine Courthieu, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "2",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique & Galet",
+      "substructure_material": "Béton sculpté",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois et aucun R+1",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Bardage PVC",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-085",
+    "kind": "house",
+    "map": {
+      "title": "36 Rue d'Assalit, 31500 Toulouse",
+      "lat": 43.6044229,
+      "lng": 1.4687524,
+      "district": "Guilhemery",
+      "image": "house-085.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "36 Rue d'Assalit, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique & Galet",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique & PVC au R+1",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche & auvent sur la porte",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": "4 marches pour accéder\nRecul par rapport à la rue"
+    }
+  },
+  {
+    "id": "house-086",
+    "kind": "house",
+    "map": {
+      "title": "38 Rue d'Assalit, 31500 Toulouse",
+      "lat": 43.6044801,
+      "lng": 1.468696,
+      "district": "Guilhemery",
+      "image": "house-086.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "38 Rue d'Assalit, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Brique & Galet recouverte par du crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "3 marches pour accéder\nRecul par rapport à la rue"
+    }
+  },
+  {
+    "id": "house-087",
+    "kind": "house",
+    "map": {
+      "title": "37 Rue d'Assalit, 31500 Toulouse",
+      "lat": 43.6047429,
+      "lng": 1.4681316,
+      "district": "Guilhemery",
+      "image": "house-087.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "37 Rue d'Assalit, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche & Déco brique entre RDC et R+1",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Entrée à l'arrière, pas sur la rue\nOrientation façade principale pas côté rue"
+    }
+  },
+  {
+    "id": "house-088",
+    "kind": "house",
+    "map": {
+      "title": "35 Rue d'Assalit, 31500 Toulouse",
+      "lat": 43.6046094,
+      "lng": 1.4682782,
+      "district": "Guilhemery",
+      "image": "house-088.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "35 Rue d'Assalit, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Angle",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & Déco en brique autour des oculi en losange",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Entrée sur le côté gauche de la maison\nBarreaux sur les oculi"
+    }
+  },
+  {
+    "id": "house-089",
+    "kind": "house",
+    "map": {
+      "title": "26 Rue de Griffoulet, 31500 Toulouse",
+      "lat": 43.6044718,
+      "lng": 1.4680298,
+      "district": "Guilhemery",
+      "image": "house-089.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "26 Rue de Griffoulet, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Crépis",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-090",
+    "kind": "house",
+    "map": {
+      "title": "21 Rue de Griffoulet, 31500 Toulouse",
+      "lat": 43.6045721,
+      "lng": 1.4678079,
+      "district": "Guilhemery",
+      "image": "house-090.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond (rebouché)",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "21 Rue de Griffoulet, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond (rebouché)",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Entrée décrochée en retrait par rapport à la rue"
+    }
+  },
+  {
+    "id": "house-091",
+    "kind": "house",
+    "map": {
+      "title": "8 Rue de Griffoulet, 31500 Toulouse",
+      "lat": 43.6040189,
+      "lng": 1.4672505,
+      "district": "Guilhemery",
+      "image": "house-091.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "8 Rue de Griffoulet, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Non mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation et aggrandissement avec volume à droite (sur la façade sur rue)",
+      "extension_material": "Crépis",
+      "notes": "Entrée sur le côté gauche de la maison\nOrientation façade principale pas côté rue\nSur-élévation et agrandissement"
+    }
+  },
+  {
+    "id": "house-092",
+    "kind": "house",
+    "map": {
+      "title": "3 Rue Saint-Laurent, 31500 Toulouse",
+      "lat": 43.6150273,
+      "lng": 1.45513,
+      "district": "Marengo",
+      "image": "house-092.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "3 Rue Saint-Laurent, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Béton sculpté aspect brique",
+      "substructure_material": "Béton sculpté aspect brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois décoratif en R+1 sinon roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-093",
+    "kind": "house",
+    "map": {
+      "title": "7 Rue Saint-Laurent, 31500 Toulouse",
+      "lat": 43.6151358,
+      "lng": 1.4548937,
+      "district": "Marengo",
+      "image": "house-093.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "7 Rue Saint-Laurent, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-094",
+    "kind": "house",
+    "map": {
+      "title": "10 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6175694,
+      "lng": 1.4559215,
+      "district": "Marengo",
+      "image": "house-094.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond (rebouché)",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "10 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond (rebouché)",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": "Sur-élévation en peu en avant\nOculi décoration\nFrise de parement"
+    }
+  },
+  {
+    "id": "house-095",
+    "kind": "house",
+    "map": {
+      "title": "12 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6175061,
+      "lng": 1.4560128,
+      "district": "Marengo",
+      "image": "house-095.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "12 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique & Galet",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": "2 fenêtres en sur-élévation qui ne suivent pas l'ordonnencement"
+    }
+  },
+  {
+    "id": "house-096",
+    "kind": "house",
+    "map": {
+      "title": "18 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6173859,
+      "lng": 1.4561859,
+      "district": "Marengo",
+      "image": "house-096.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "18 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-097",
+    "kind": "house",
+    "map": {
+      "title": "18 Bis Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6173682,
+      "lng": 1.4563017,
+      "district": "Marengo",
+      "image": "house-097.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "2",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "18 Bis Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "2",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-098",
+    "kind": "house",
+    "map": {
+      "title": "14 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.61746489999999,
+      "lng": 1.4560721,
+      "district": "Marengo",
+      "image": "house-098.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+2",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "14 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+2",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Crépis",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation de 2 niveaux",
+      "extension_material": "Crépis",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-099",
+    "kind": "house",
+    "map": {
+      "title": "16 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6174302,
+      "lng": 1.4561221,
+      "district": "Marengo",
+      "image": "house-099.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "16 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-100",
+    "kind": "house",
+    "map": {
+      "title": "13 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.617532,
+      "lng": 1.4563297,
+      "district": "Marengo",
+      "image": "house-100.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Trèfle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "13 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Béton et brique RDC et brique R+1",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Trèfle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-101",
+    "kind": "house",
+    "map": {
+      "title": "15 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.61749289999999,
+      "lng": 1.456386,
+      "district": "Marengo",
+      "image": "house-101.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "2",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "15 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "2",
+      "porte_position": "Bois",
+      "facade_material": "Crépis (en-dessous brique et galet)",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Fenêtre en RDC aggrandit"
+    }
+  },
+  {
+    "id": "house-102",
+    "kind": "house",
+    "map": {
+      "title": "17 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6174578,
+      "lng": 1.4564367,
+      "district": "Marengo",
+      "image": "house-102.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "17 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Garde-corps en métal au R+1"
+    }
+  },
+  {
+    "id": "house-103",
+    "kind": "house",
+    "map": {
+      "title": "19 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.61742,
+      "lng": 1.4564913,
+      "district": "Marengo",
+      "image": "house-103.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "19 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Agrandissment des combles (petite sur-élévation)",
+      "extension_material": "",
+      "notes": "Trace des anciens oculi qui ont été rebouché et déplacé"
+    }
+  },
+  {
+    "id": "house-104",
+    "kind": "house",
+    "map": {
+      "title": "21 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6173833,
+      "lng": 1.4565443,
+      "district": "Marengo",
+      "image": "house-104.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "21 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-105",
+    "kind": "house",
+    "map": {
+      "title": "33 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6171237,
+      "lng": 1.456947,
+      "district": "Marengo",
+      "image": "house-105.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "33 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis (brique recouverte)",
+      "substructure_material": "Crépis (brique recouverte)",
+      "encadrement_material": "Crépis (brique recouverte)",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Bloc béton",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-106",
+    "kind": "house",
+    "map": {
+      "title": "26 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6169871,
+      "lng": 1.4567613,
+      "district": "Marengo",
+      "image": "house-106.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "26 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche & Antéfixe & décoration en fer aux fenêtres R+1",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-107",
+    "kind": "house",
+    "map": {
+      "title": "30 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6168881,
+      "lng": 1.4569041,
+      "district": "Marengo",
+      "image": "house-107.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "30 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Porte en recul couloir\nPVC ou alu",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Entrée en recul avec couloir"
+    }
+  },
+  {
+    "id": "house-108",
+    "kind": "house",
+    "map": {
+      "title": "32 Rue Saint-Louis, 31500 Toulouse",
+      "lat": 43.6168409,
+      "lng": 1.4569722,
+      "district": "Marengo",
+      "image": "house-108.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+2",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "32 Rue Saint-Louis, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+2",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Brique",
+      "notes": "Sur-élévation en retrait"
+    }
+  },
+  {
+    "id": "house-109",
+    "kind": "house",
+    "map": {
+      "title": "47 Rue de Pèriole, 31500 Toulouse",
+      "lat": 43.6164801,
+      "lng": 1.4570635,
+      "district": "Marengo",
+      "image": "house-109.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "47 Rue de Pèriole, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Crépis",
+      "volets_type": "Roulant & Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-110",
+    "kind": "house",
+    "map": {
+      "title": "5 Rue Jolimont, 31500 Toulouse",
+      "lat": 43.6150392,
+      "lng": 1.4603527,
+      "district": "Marengo",
+      "image": "house-110.webp"
+    },
+    "filters": {
+      "district": "Marengo",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "5 Rue Jolimont, 31500 Toulouse",
+      "district": "Marengo",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Pas de volet",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-111",
+    "kind": "house",
+    "map": {
+      "title": "6 Rue Garipuy, 31500 Toulouse",
+      "lat": 43.6110999,
+      "lng": 1.4589785,
+      "district": "Jolimont",
+      "image": "house-111.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "6 Rue Garipuy, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "AUCUN",
+      "volets_type": "Roulant",
+      "decorations": "Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-112",
+    "kind": "house",
+    "map": {
+      "title": "8 Rue Garipuy, 31500 Toulouse",
+      "lat": 43.6111063,
+      "lng": 1.458906,
+      "district": "Jolimont",
+      "image": "house-112.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "8 Rue Garipuy, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-113",
+    "kind": "house",
+    "map": {
+      "title": "12 Rue Garipuy, 31500 Toulouse",
+      "lat": 43.6111742,
+      "lng": 1.4587702,
+      "district": "Jolimont",
+      "image": "house-113.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1 + comble",
+      "travees": "3",
+      "oculi": "FAUX",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "12 Rue Garipuy, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1 + comble",
+      "travees": "3",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois RDC et métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation de 2 niveaux",
+      "extension_material": "Crépis",
+      "notes": "Toiture particulière"
+    }
+  },
+  {
+    "id": "house-114",
+    "kind": "house",
+    "map": {
+      "title": "16 Rue Peyte, 31500 Toulouse",
+      "lat": 43.6107923,
+      "lng": 1.4584612,
+      "district": "Jolimont",
+      "image": "house-114.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1 + comble",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "16 Rue Peyte, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1 + comble",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation sur la travée du milieu",
+      "extension_material": "Crépis",
+      "notes": "Sur-élévation particulière avec une fenêtre sur façade sur rue"
+    }
+  },
+  {
+    "id": "house-115",
+    "kind": "house",
+    "map": {
+      "title": "7 Rue Montcabrier, 31500 Toulouse",
+      "lat": 43.6105539,
+      "lng": 1.4579503,
+      "district": "Jolimont",
+      "image": "house-115.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "7 Rue Montcabrier, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Losange",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 logements dans la maison"
+    }
+  },
+  {
+    "id": "house-116",
+    "kind": "house",
+    "map": {
+      "title": "12 Rue Montcabrier, 31500 Toulouse",
+      "lat": 43.6106609,
+      "lng": 1.4580862,
+      "district": "Jolimont",
+      "image": "house-116.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "12 Rue Montcabrier, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder\nFenêtre du sous-sol"
+    }
+  },
+  {
+    "id": "house-117",
+    "kind": "house",
+    "map": {
+      "title": "14 Rue Montcabrier, 31500 Toulouse",
+      "lat": 43.610602,
+      "lng": 1.4581877,
+      "district": "Jolimont",
+      "image": "house-117.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "14 Rue Montcabrier, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois (porte en recul)",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "6 logements"
+    }
+  },
+  {
+    "id": "house-118",
+    "kind": "house",
+    "map": {
+      "title": "18 Rue Montcabrier, 31500 Toulouse",
+      "lat": 43.61045559999999,
+      "lng": 1.4586374,
+      "district": "Jolimont",
+      "image": "house-118.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Carré",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "18 Rue Montcabrier, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Acier (porte en recul)",
+      "facade_material": "Crépis RDC & Brique R+1",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Crépis RDC & Brique R+1",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Carré",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Brique",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-119",
+    "kind": "house",
+    "map": {
+      "title": "50 Rue du dix avril, 31500 Toulouse",
+      "lat": 43.6105194,
+      "lng": 1.4586976,
+      "district": "Jolimont",
+      "image": "house-119.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+2",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "50 Rue du dix avril, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+2",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Faïence",
+      "encadrement_material": "AUCUN",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-120",
+    "kind": "house",
+    "map": {
+      "title": "54 Rue du dix avril, 31500 Toulouse",
+      "lat": 43.6106286,
+      "lng": 1.45888,
+      "district": "Jolimont",
+      "image": "house-120.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "54 Rue du dix avril, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 garages"
+    }
+  },
+  {
+    "id": "house-121",
+    "kind": "house",
+    "map": {
+      "title": "65 Rue du dix avril, 31500 Toulouse",
+      "lat": 43.61104220000001,
+      "lng": 1.4597878,
+      "district": "Jolimont",
+      "image": "house-121.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "65 Rue du dix avril, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Portail sur la rue, recul de la maison par rapport à la voirie"
+    }
+  },
+  {
+    "id": "house-122",
+    "kind": "house",
+    "map": {
+      "title": "2 Rue Garipuy, 31500 Toulouse",
+      "lat": 43.611095,
+      "lng": 1.4592556,
+      "district": "Jolimont",
+      "image": "house-122.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+2",
+      "travees": "2",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "2 Rue Garipuy, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+2",
+      "travees": "2",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "PVC",
+      "notes": "Portail sur la rue, recul de la maison par rapport à la voirie"
+    }
+  },
+  {
+    "id": "house-123",
+    "kind": "house",
+    "map": {
+      "title": "58 Rue Maréchal Honoré Reille, 31500 Toulouse",
+      "lat": 43.6120797,
+      "lng": 1.4596636,
+      "district": "Jolimont",
+      "image": "house-123.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "58 Rue Maréchal Honoré Reille, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "Sur-élévation toute vitrée\n3 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-124",
+    "kind": "house",
+    "map": {
+      "title": "4 Rue Saint-Sylve, 31500 Toulouse",
+      "lat": 43.608767,
+      "lng": 1.4584259,
+      "district": "Jolimont",
+      "image": "house-124.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "4 Rue Saint-Sylve, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant R+1 / Métal RDC",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-125",
+    "kind": "house",
+    "map": {
+      "title": "7 Rue du Couvent, 31500 Toulouse",
+      "lat": 43.609033,
+      "lng": 1.4588251,
+      "district": "Jolimont",
+      "image": "house-125.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "1",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "7 Rue du Couvent, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne à gauche",
+      "levels": "R+1",
+      "travees": "1",
+      "porte_position": "INCONNU",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": "Entrée sur le côté droit de la maison\nOrientation façade principale pas côté rue"
+    }
+  },
+  {
+    "id": "house-126",
+    "kind": "house",
+    "map": {
+      "title": "15 Rue Saint-Sylve, 31500 Toulouse",
+      "lat": 43.6090579,
+      "lng": 1.4585208,
+      "district": "Jolimont",
+      "image": "house-126.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "15 Rue Saint-Sylve, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Béton sculpté aspect pierre",
+      "substructure_material": "Béton sculpté aspect pierre",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant R+1 / Métal RDC",
+      "decorations": "Frise & Corniche & décoration en fer fenêtre R+1",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-127",
+    "kind": "house",
+    "map": {
+      "title": "23 Rue Saint-Sylve, 31500 Toulouse",
+      "lat": 43.609509,
+      "lng": 1.458421,
+      "district": "Jolimont",
+      "image": "house-127.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Carré",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "23 Rue Saint-Sylve, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Carré",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-128",
+    "kind": "house",
+    "map": {
+      "title": "22 Rue Saint-Sylve, 31500 Toulouse",
+      "lat": 43.6096868,
+      "lng": 1.458103,
+      "district": "Jolimont",
+      "image": "house-128.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "22 Rue Saint-Sylve, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-129",
+    "kind": "house",
+    "map": {
+      "title": "29 Rue Saint-Sylve, 31500 Toulouse",
+      "lat": 43.6098542,
+      "lng": 1.4582941,
+      "district": "Jolimont",
+      "image": "house-129.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Hexagone",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "29 Rue Saint-Sylve, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant R+1 / Métal RDC",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Hexagone",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-130",
+    "kind": "house",
+    "map": {
+      "title": "31 Rue Saint-Sylve, 31500 Toulouse",
+      "lat": 43.60992359999999,
+      "lng": 1.4583257,
+      "district": "Jolimont",
+      "image": "house-130.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "31 Rue Saint-Sylve, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "3 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-131",
+    "kind": "house",
+    "map": {
+      "title": "32 Rue Saint-Sylve, 31500 Toulouse",
+      "lat": 43.6100362,
+      "lng": 1.4579989,
+      "district": "Jolimont",
+      "image": "house-131.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "32 Rue Saint-Sylve, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-132",
+    "kind": "house",
+    "map": {
+      "title": "44 Rue Saint-Sylve, 31500 Toulouse",
+      "lat": 43.6100409,
+      "lng": 1.4579942,
+      "district": "Jolimont",
+      "image": "house-132.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "44 Rue Saint-Sylve, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-133",
+    "kind": "house",
+    "map": {
+      "title": "40 Rue du dix avril, 31500 Toulouse",
+      "lat": 43.6100556,
+      "lng": 1.4576366,
+      "district": "Jolimont",
+      "image": "house-133.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "40 Rue du dix avril, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche & chapiteau en brique en décoration entre fenêtre R+1",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-134",
+    "kind": "house",
+    "map": {
+      "title": "29 Rue du dix avril, 31500 Toulouse",
+      "lat": 43.6100916,
+      "lng": 1.4572629,
+      "district": "Jolimont",
+      "image": "house-134.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "29 Rue du dix avril, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-135",
+    "kind": "house",
+    "map": {
+      "title": "25 Rue du dix avril, 31500 Toulouse",
+      "lat": 43.6100236,
+      "lng": 1.4571249,
+      "district": "Jolimont",
+      "image": "house-135.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "25 Rue du dix avril, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder\nAncienne ouverture plus grande en RDC"
+    }
+  },
+  {
+    "id": "house-136",
+    "kind": "house",
+    "map": {
+      "title": "4 Avenue de la Colonne, 31500 Toulouse",
+      "lat": 43.6081453,
+      "lng": 1.4572006,
+      "district": "Jolimont",
+      "image": "house-136.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "4 Avenue de la Colonne, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Plusieurs logements"
+    }
+  },
+  {
+    "id": "house-137",
+    "kind": "house",
+    "map": {
+      "title": "8 Avenue de la Colonne, 31500 Toulouse",
+      "lat": 43.608204,
+      "lng": 1.457424,
+      "district": "Jolimont",
+      "image": "house-137.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+2",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "8 Avenue de la Colonne, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+2",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Brique",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "Grand ancienne ouverture transformé en 1 grande porte et une fenêtre au-dessus"
+    }
+  },
+  {
+    "id": "house-138",
+    "kind": "house",
+    "map": {
+      "title": "7 Avenue de la Colonne, 31500 Toulouse",
+      "lat": 43.6080801,
+      "lng": 1.4577829,
+      "district": "Jolimont",
+      "image": "house-138.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+2",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "7 Avenue de la Colonne, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyene",
+      "levels": "R+2",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder\nPlusieurs logements"
+    }
+  },
+  {
+    "id": "house-139",
+    "kind": "house",
+    "map": {
+      "title": "9 Avenue de la Colonne, 31500 Toulouse",
+      "lat": 43.6081073,
+      "lng": 1.4578966,
+      "district": "Jolimont",
+      "image": "house-139.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "9 Avenue de la Colonne, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "Acier",
+      "facade_material": "Brique",
+      "substructure_material": "Béton sculpté",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche & Antéfixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-140",
+    "kind": "house",
+    "map": {
+      "title": "13 Bis Avenue de la Colonne, 31500 Toulouse",
+      "lat": 43.6081621,
+      "lng": 1.4582189,
+      "district": "Jolimont",
+      "image": "house-140.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "13 Bis Avenue de la Colonne, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Béton sculpté",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-141",
+    "kind": "house",
+    "map": {
+      "title": "20 Avenue de la Colonne, 31500 Toulouse",
+      "lat": 43.6084431,
+      "lng": 1.4584188,
+      "district": "Jolimont",
+      "image": "house-141.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+2",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "20 Avenue de la Colonne, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+2",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-142",
+    "kind": "house",
+    "map": {
+      "title": "5 Rue des Gongous, 31500 Toulouse",
+      "lat": 43.6082933,
+      "lng": 1.4597363,
+      "district": "Jolimont",
+      "image": "house-142.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "5 Rue des Gongous, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Angle",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "3 logements"
+    }
+  },
+  {
+    "id": "house-143",
+    "kind": "house",
+    "map": {
+      "title": "37 Rue Paul Dupin, 31500 Toulouse",
+      "lat": 43.6082603,
+      "lng": 1.459674,
+      "district": "Jolimont",
+      "image": "house-143.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond (rebouché)",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "37 Rue Paul Dupin, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond (rebouché)",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-144",
+    "kind": "house",
+    "map": {
+      "title": "46 Rue Paul Dupin, 31500 Toulouse",
+      "lat": 43.6081345,
+      "lng": 1.45979,
+      "district": "Jolimont",
+      "image": "house-144.webp"
+    },
+    "filters": {
+      "district": "Jolimont",
+      "levels": "R+1",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond (rebouché)",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "46 Rue Paul Dupin, 31500 Toulouse",
+      "district": "Jolimont",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "3",
+      "porte_position": "Acier",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond (rebouché)",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Crépis",
+      "notes": ""
+    }
+  },
+  {
+    "id": "house-145",
+    "kind": "house",
+    "map": {
+      "title": "6 Rue D'Aboukir, 31500 Toulouse",
+      "lat": 43.6037697,
+      "lng": 1.4650521,
+      "district": "Bonhoure",
+      "image": "house-145.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "6 Rue D'Aboukir, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-146",
+    "kind": "house",
+    "map": {
+      "title": "21 Place Marius Pinel, 31500 Toulouse",
+      "lat": 43.6024405,
+      "lng": 1.4655282,
+      "district": "Bonhoure",
+      "image": "house-146.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "21 Place Marius Pinel, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "AUCUN",
+      "volets_type": "Métal",
+      "decorations": "Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-147",
+    "kind": "house",
+    "map": {
+      "title": "13 Place Marius Pinel, 31500 Toulouse",
+      "lat": 43.6030476,
+      "lng": 1.466832,
+      "district": "Bonhoure",
+      "image": "house-147.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "13 Place Marius Pinel, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Non Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche & éléments décoratifs en brique",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "En retrait par rapport à la rue"
+    }
+  },
+  {
+    "id": "house-148",
+    "kind": "house",
+    "map": {
+      "title": "28 Place Marius Pinel, 31500 Toulouse",
+      "lat": 43.6028262,
+      "lng": 1.4664882,
+      "district": "Bonhoure",
+      "image": "house-148.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "28 Place Marius Pinel, 31500 Toulouse",
+      "district": "Bonhoure",
+      "mitoyennete": "Non Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Extension contemporaine",
+      "extension_material": "Béton",
+      "notes": "En retrait par rapport à la rue / Façade avec le pignon sur la rue"
+    }
+  },
+  {
+    "id": "house-149",
+    "kind": "house",
+    "map": {
+      "title": "84 Rue de la Providence",
+      "lat": 43.6036898,
+      "lng": 1.4629653,
+      "district": "Bonhoure",
+      "image": "house-149.webp"
+    },
+    "filters": {
+      "district": "Bonhoure",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "84 Rue de la Providence",
+      "district": "Bonhoure",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton / Crépis",
+      "notes": "2 marches pour accéder"
+    }
+  },
+  {
+    "id": "house-150",
+    "kind": "house",
+    "map": {
+      "title": "46 Avenue Raymond-Naves, 31500 Toulouse",
+      "lat": 43.5987374,
+      "lng": 1.4691814,
+      "district": "Côte pavée",
+      "image": "house-150.webp"
+    },
+    "filters": {
+      "district": "Côte pavée",
+      "levels": "RDC",
+      "travees": "5",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "46 Avenue Raymond-Naves, 31500 Toulouse",
+      "district": "Côte pavée",
+      "mitoyennete": "Non Mitoyenne",
+      "levels": "RDC",
+      "travees": "5",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "En retrait par rapport à la rue"
+    }
+  },
+  {
+    "id": "house-151",
+    "kind": "house",
+    "map": {
+      "title": "24 Avenue Raymond-Naves, 31500 Toulouse",
+      "lat": 43.5992561,
+      "lng": 1.4671294,
+      "district": "Côte pavée",
+      "image": "house-151.webp"
+    },
+    "filters": {
+      "district": "Côte pavée",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "24 Avenue Raymond-Naves, 31500 Toulouse",
+      "district": "Côte pavée",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-152",
+    "kind": "house",
+    "map": {
+      "title": "26 Avenues Raymond-Naves, 31500 Toulouse",
+      "lat": 43.5992249,
+      "lng": 1.4672238,
+      "district": "Côte pavée",
+      "image": "house-152.webp"
+    },
+    "filters": {
+      "district": "Côte pavée",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "FAUX",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "26 Avenues Raymond-Naves, 31500 Toulouse",
+      "district": "Côte pavée",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Corniche",
+      "oculi": "FAUX",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-153",
+    "kind": "house",
+    "map": {
+      "title": "28 Avenue Raymond-Naves, 31500 Toulouse",
+      "lat": 43.59918,
+      "lng": 1.4673741,
+      "district": "Côte pavée",
+      "image": "house-153.webp"
+    },
+    "filters": {
+      "district": "Côte pavée",
+      "levels": "R+1",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "28 Avenue Raymond-Naves, 31500 Toulouse",
+      "district": "Côte pavée",
+      "mitoyennete": "Mitoyenne",
+      "levels": "R+1",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Métal",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rectangle",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Béton",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-154",
+    "kind": "house",
+    "map": {
+      "title": "44 Avenues Raymond-Naves, 31500 Toulouse",
+      "lat": 43.5990002,
+      "lng": 1.4688165,
+      "district": "Côte pavée",
+      "image": "house-154.webp"
+    },
+    "filters": {
+      "district": "Côte pavée",
+      "levels": "R+1",
+      "travees": "5",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "44 Avenues Raymond-Naves, 31500 Toulouse",
+      "district": "Côte pavée",
+      "mitoyennete": "Mitoyenne à droite",
+      "levels": "R+1",
+      "travees": "5",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche & antéfrixe",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Sur-élévation",
+      "extension_material": "Bardage PVC",
+      "notes": "En retrait par rapport à la rue, auvent"
+    }
+  },
+  {
+    "id": "house-155",
+    "kind": "house",
+    "map": {
+      "title": "12 Rue Alexandre Ducos, 31500 Toulouse",
+      "lat": 43.5993649,
+      "lng": 1.4715486,
+      "district": "Côte pavée",
+      "image": "house-155.webp"
+    },
+    "filters": {
+      "district": "Côte pavée",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "12 Rue Alexandre Ducos, 31500 Toulouse",
+      "district": "Côte pavée",
+      "mitoyennete": "Mitoyenne",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Crépis",
+      "substructure_material": "NON",
+      "encadrement_material": "Béton",
+      "volets_type": "NON",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "En retrait par rapport à la rue, auvent"
+    }
+  },
+  {
+    "id": "house-156",
+    "kind": "house",
+    "map": {
+      "title": "22 Rue Alexandre Ducos, 31500 Toulouse",
+      "lat": 43.5997832,
+      "lng": 1.4713962,
+      "district": "Côte pavée",
+      "image": "house-156.webp"
+    },
+    "filters": {
+      "district": "Côte pavée",
+      "levels": "RDC",
+      "travees": "4",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "22 Rue Alexandre Ducos, 31500 Toulouse",
+      "district": "Côte pavée",
+      "mitoyennete": "Mitoyenne à droite",
+      "levels": "RDC",
+      "travees": "4",
+      "porte_position": "Bois",
+      "facade_material": "Crépis",
+      "substructure_material": "Crépis",
+      "encadrement_material": "Brique",
+      "volets_type": "Bois",
+      "decorations": "Frise & Corniche",
+      "oculi": "VRAI",
+      "oculi_shape": "Rond",
+      "extension": "VRAI",
+      "extension_type": "Extension latérale",
+      "extension_material": "Béton",
+      "notes": "1 marche pour accéder"
+    }
+  },
+  {
+    "id": "house-157",
+    "kind": "house",
+    "map": {
+      "title": "8 Rue d'Assalit, 31500 Toulouse",
+      "lat": 43.6029993,
+      "lng": 1.4705078,
+      "district": "Guilhemery",
+      "image": "house-157.webp"
+    },
+    "filters": {
+      "district": "Guilhemery",
+      "levels": "RDC",
+      "travees": "3",
+      "oculi": "FAUX",
+      "extension": "FAUX"
+    },
+    "detail": {
+      "address": "8 Rue d'Assalit, 31500 Toulouse",
+      "district": "Guilhemery",
+      "mitoyennete": "Mitoyenne à gauche",
+      "levels": "RDC",
+      "travees": "3",
+      "porte_position": "Bois",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Aucun",
+      "decorations": "Frise & Corniche & éléments décoratifs en céramique",
+      "oculi": "FAUX",
+      "extension": "FAUX",
+      "extension_type": "",
+      "extension_material": "",
+      "notes": "3 marches pour accéder, en retrait par rapport à la rue, auvent"
+    }
+  },
+  {
+    "id": "house-158",
+    "kind": "house",
+    "map": {
+      "title": "167 Avenue Saint-Exupéry, 31400 Toulouse",
+      "lat": 43.5816034,
+      "lng": 1.4760314,
+      "district": "Côte pavée",
+      "image": "house-158.webp"
+    },
+    "filters": {
+      "district": "Côte pavée",
+      "levels": "R+3",
+      "travees": "6",
+      "oculi": "FAUX",
+      "extension": "VRAI"
+    },
+    "detail": {
+      "address": "167 Avenue Saint-Exupéry, 31400 Toulouse",
+      "district": "Côte pavée",
+      "mitoyennete": "Non Mitoyenne",
+      "levels": "R+3",
+      "travees": "6",
+      "porte_position": "PVC ou Alu",
+      "facade_material": "Brique",
+      "substructure_material": "Béton",
+      "encadrement_material": "Brique",
+      "volets_type": "Roulant",
+      "decorations": "Frise & Corniche",
+      "oculi": "FAUX",
+      "extension": "VRAI",
+      "extension_type": "Projet de construction neuf",
+      "extension_material": "",
+      "notes": "Un projet de construction d'immeuble est réalisé sur cette parcelle. Seul la façade de la maison toulousaine est conservée"
+    }
+  }
+]

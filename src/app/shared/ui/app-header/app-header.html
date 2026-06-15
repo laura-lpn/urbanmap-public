@@ -1,0 +1,62 @@
+<header class="surface border-b app-border backdrop-blur">
+  <div
+    class="mx-auto flex max-w-350 items-center justify-between gap-3 px-3 py-2.5 sm:px-4 sm:py-3"
+  >
+    <a
+      routerLink="/"
+      class="brand-link min-w-0 flex items-center gap-2.5 transition-opacity hover:opacity-80 sm:gap-3"
+    >
+      <div class="app-accent-bg h-12 w-12 shrink-0 rounded-lg sm:h-10 sm:w-10">
+        <img src="assets/logo.svg" alt="Logo UrbanMap" class="h-full w-full object-contain p-0.5" />
+      </div>
+
+      <div class="min-w-0 leading-tight">
+        <div
+          class="truncate text-sm font-semibold"
+          [ngClass]="explorationMode.isGraffiti() ? 'font-title graffiti-title' : 'font-title'"
+        >
+          UrbanMap
+        </div>
+
+        <div class="font-body hidden truncate text-xs muted sm:block">
+          @if (explorationMode.isHouses()) {
+            Toulouse bâtie — maisons toulousaines & mutations
+          } @else {
+            Toulouse peinte — graffiti, street art & espace public
+          }
+        </div>
+      </div>
+    </a>
+
+    <div class="flex shrink-0 items-center gap-2 sm:gap-3">
+      <div class="hidden lg:block">
+        <span class="font-body text-xs muted">
+          @if (explorationMode.isHouses()) {
+            Mode maisons
+          } @else {
+            Mode graffiti
+          }
+        </span>
+      </div>
+
+      <nav class="flex items-center gap-1.5 sm:gap-2">
+        <a
+          routerLink="/"
+          routerLinkActive="app-button-active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="font-body rounded-full border px-2.5 py-1.5 text-[11px] transition app-button-idle sm:px-3 sm:text-xs"
+        >
+          Carte
+        </a>
+
+        <a
+          routerLink="/a-propos"
+          routerLinkActive="app-button-active"
+          class="font-body rounded-full border px-2.5 py-1.5 text-[11px] transition app-button-idle sm:px-3 sm:text-xs"
+        >
+          À propos
+        </a>
+      </nav>
+    </div>
+  </div>
+</header>
